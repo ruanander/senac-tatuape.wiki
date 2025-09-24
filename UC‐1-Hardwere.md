@@ -1,12 +1,12 @@
 # Monitor
-### 🖥️ Monitor
+🖥️ Monitor
 
 O monitor é responsável por exibir a imagem gerada pela placa de vídeo.  
 Suas características influenciam diretamente na **qualidade visual** e na **experiência nos jogos e aplicações**.
 
 ---
 
-#### 📊 Principais Especificações
+📊 Principais Especificações
 
 - **Hz (Hertz):** quantidade de quadros por segundo que o monitor consegue exibir.  
   - Quanto **maior**, mais fluidez (ex.: 60Hz, 120Hz, 144Hz, 240Hz).  
@@ -18,7 +18,7 @@ Suas características influenciam diretamente na **qualidade visual** e na **exp
 
 ---
 
-#### 🖼️ Tipos de Painel
+🖼️ Tipos de Painel
 
 - **VA (Vertical Alignment):** melhor contraste e pretos mais profundos.  
 - **IPS (In-Plane Switching):** cores mais vivas e ângulos de visão maiores.  
@@ -28,13 +28,13 @@ Suas características influenciam diretamente na **qualidade visual** e na **exp
 
 ---
 
-### 🎯 Dica Final
+🎯 Dica Final
 A escolha do monitor deve estar alinhada com a **placa de vídeo** e o **uso desejado**:  
 - **Competitivo** → TN ou IPS com **alta taxa de atualização**.  
 - **Qualidade de imagem** → IPS, VA ou OLED.  
 
 # Placa De Vídeo
-### 🎮 Placa de Vídeo
+🎮 Placa de Vídeo
 
 As placas de vídeo utilizam o padrão **PCI Express (PCIe)**, que possui diferentes versões:  
 **1.0, 2.0, 3.0, 4.0 e 5.0**.  
@@ -44,32 +44,32 @@ Além disso, existem variações de **4x, 8x e 16x**, que indicam quantas linhas
 
 ---
 
-#### 🔧 Exemplo Prático
+🔧 Exemplo Prático
 - Se você tem uma placa de vídeo **PCIe 3.0** e instalar em uma placa-mãe com **PCIe 2.0**, haverá **perda de desempenho**.  
 - Se instalar em uma placa-mãe **PCIe 4.0**, ela funcionará normalmente, mas **não aproveitará todo o potencial do slot** (ficará limitada ao 3.0).  
 
 ---
 
-### 💡 Tecnologias da Placa de Vídeo
+ 💡 Tecnologias da Placa de Vídeo
 
 - **Ray Tracing** → tecnologia que simula o comportamento real da luz, deixando os gráficos mais realistas.  
   ⚠️ Porém, exige muito da placa e pode causar **queda de desempenho**.  
 
 ---
 
-### 📺 Observação Importante
+📺 Observação Importante
 - Uma placa de vídeo potente perde qualidade se for usada com um **monitor de baixa qualidade** (baixa taxa de atualização ou resolução).  
 
 # Placa Mãe
-# 🖥️ Placas-Mãe para AMD  
+ 🖥️ Placas-Mãe para AMD  
 
-## Soquete AM5 (Ryzen 7000, 8000, 9000)  
+ Soquete AM5 (Ryzen 7000, 8000, 9000)  
 
 - **A** → Entrada (ex: A620)  
 - **B** → Intermediária (ex: B650, B840, B850)  
 - **X** → Topo de linha (ex: X670, X870)  
 
-### 🔝 Principais Marcas  
+ 🔝 Principais Marcas  
 - ++++ **ASUS**, **Gigabyte AORUS**, **MSI**, **ASRock** (alta qualidade)  
 - +++ **Biostar**, **Colorful** (mais simples)  
 
@@ -77,25 +77,25 @@ Além disso, existem variações de **4x, 8x e 16x**, que indicam quantas linhas
 
 ---
 
-## 🔌 Conectores da Placa-Mãe  
+ 🔌 Conectores da Placa-Mãe  
 
 - **PWM** → Ventoinhas (fans)  
 - **AIO_PUMP** → Bomba do water cooler  
 - **Hub / Splitter** → Conectores para **ARGB** e **RGB**  
 - **Controladora ARGB** → Gerencia iluminação ARGB  
 
-### Diagnóstico  
+ Diagnóstico  
 - **Debug LED** → Indica erros (quando o PC não dá vídeo)  
 - **Speaker** → Similar ao Debug, mas com **sons de alerta**  
 - **CLRTC** → Reseta a BIOS  
 - **POST** → Auto-teste de inicialização  
 
-### USB  
+ USB  
 - **USB 3.0** → Mais rápido (geralmente azul)  
 - **USB-C** → Novo padrão reversível  
 - **USB 2.0** → Padrão antigo  
 
-### Outros Conectores  
+ Outros Conectores  
 - **Painel Frontal (JFP)** → Botão de ligar, reset, LEDs etc  
 - **Chipset** → Gerencia toda a placa-mãe (coração do sistema)  
 - **PCI Express 16X** → Placa de vídeo  
@@ -106,32 +106,32 @@ Além disso, existem variações de **4x, 8x e 16x**, que indicam quantas linhas
 
 # Processador
 
-## ⚙️ Processadores
+ ⚙️ Processadores
 
-## 🔢 Frequência (GHz)  
+ 🔢 Frequência (GHz)  
 - **GHz** = frequência do processador (velocidade de operação).  
 - Quanto maior, mais instruções por segundo ele pode executar.  
 
-## 🧩 Núcleos e Threads  
+ 🧩 Núcleos e Threads  
 - **Cores (núcleos físicos):** cada núcleo executa tarefas de forma independente.  
 - **Threads (núcleos lógicos):** dividem cada núcleo em processos lógicos, melhorando o desempenho em multitarefas.  
 - Em geral: **mais núcleos e threads = melhor desempenho**.  
 
-### Exemplo:  
+ Exemplo:  
 - `2 núcleos / 2 threads` < `2 núcleos / 4 threads`  
 
-## 🖥️ Linhas de Processadores  
+ 🖥️ Linhas de Processadores  
 
-### AMD Ryzen  
+ AMD Ryzen  
 - **Soquete AM4:** Ryzen série **1000 a 5000**  
 - **Soquete AM5:** Ryzen série **7000 a 9000**  
 
-### Intel  
+ Intel  
 - **LGA 1200:** 10ª e 11ª geração  
 - **LGA 1700:** 12ª, 13ª e 14ª geração  
 - **LGA 1851:** Ultra série **200**  
 
-## 🗂️ Caches  
+ 🗂️ Caches  
 - O **cache** funciona como memória ultrarrápida dentro do processador.  
 - Ele reduz a **latência** e melhora o desempenho.  
 - Para calcular o total de cache: **L2 + L3**.
@@ -141,10 +141,10 @@ Além disso, existem variações de **4x, 8x e 16x**, que indicam quantas linhas
 
 > Total de cache = **L2 + L3**  
 
-## ⚡ TDP  
+ ⚡ TDP  
 - **TDP (Thermal Design Power):** quantidade de **energia (Watts)** que o processador consome e que o sistema deve dissipar.  
 - Exemplo: **TDP 120W** → exige resfriamento adequado.  
 
-## 🔬 Transistores  
+ 🔬 Transistores  
 - Quanto **menor o transistor**, menor a geração de calor.  
 - Processadores com transistores menores são **mais rápidos, mais eficientes e com maior desempenho**.  
