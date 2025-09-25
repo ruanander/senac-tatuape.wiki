@@ -1,6 +1,7 @@
 Objetivo da aula de hoje: 25/08/2025
 
 #01_ Técnico em Informática Tarde
+
 a) 1200hs +- 2 anos de curso;
 b) 100% Presencial
 c) Seg, Ter, Qua, Qui e Sex: 
