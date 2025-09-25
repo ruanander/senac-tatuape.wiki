@@ -45,3 +45,14 @@ A **Lei de Ohm** relaciona **Tensão (U)**, **Resistência (R)** e **Corrente (I
  💡 LEDs e Resistência  
 - Se a **resistência for menor** que o LED aguenta → ele **brilha mais**, mas **a vida útil diminui**.  
 - Se a **resistência for maior** que o LED aguenta → ele **brilha menos**, mas **a vida útil aumenta**.  
+
+### 🔌 Fontes de Alimentação – Fios  
+
+Nas fontes de PC mais antigas, os fios tinham cores diferentes para cada tensão.  
+Nas **fontes modernas de alto desempenho**, os cabos costumam ser **todos pretos** ou **brancos**, deixando o visual mais limpo.  
+
+ Padrão tradicional de cores:  
+- 🔴 **Vermelho** → +5V  
+- 🟡 **Amarelo** → +12V  
+- 🟠 **Laranja** → +3.3V  
+- ⚫ **Preto** → Terra (GND)  
