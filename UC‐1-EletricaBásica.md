@@ -56,3 +56,5 @@ Nas **fontes modernas de alto desempenho**, os cabos costumam ser **todos pretos
 - 🟡 **Amarelo** → +12V  
 - 🟠 **Laranja** → +3.3V  
 - ⚫ **Preto** → Terra (GND)  
+
+UC1/02-EletricaBasica/Captura de tela 2025-09-05 160402.png
