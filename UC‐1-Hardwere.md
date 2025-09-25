@@ -63,7 +63,9 @@ Além disso, existem variações de **4x, 8x e 16x**, que indicam quantas linhas
 ---
 
 - DLSS,FSR,XRS: Aumenta o FPS (Taxa de Quadros) 
-- Frame Generation: cria um quadro feito por IA, mas aumenta a latência (Demora da resposta dos comandos) Aconselhado a usar somente quando o FPS normal for 60 ou mais 
+- Frame Generation: cria quadros feitos por IA, mas aumenta a latência (Demora da resposta dos comandos) Aconselhado a usar somente quando o FPS normal for 60 ou mais 
+- Tearing: é um rasgo na tela de quadro, pode ser ajustado se você ativar V-sync ou Free sync
+
 
 # Placa Mãe
  🖥️ Placas-Mãe para AMD  
