@@ -25,8 +25,8 @@ UC-1: Básico de Hardware
 	  José de Assis: Básico Elétrica e Eletrônica (Arduino)
 	  (Seg, Qua e Sex) 08/09 - 08/10
 
-i) Turma Dividida: A=15 - B=14: - Lab18
-j) Estágio: UC-1 até UC-4
+          i) Turma Dividida: A=15 - B=14: - Lab18
+          j) Estágio: UC-1 até UC-4
 	UC-4	PI - Projeto Integrador
 	UC-8	PI - Projeto Integrador
 	UC-16 	PI - Projeto Integrador
