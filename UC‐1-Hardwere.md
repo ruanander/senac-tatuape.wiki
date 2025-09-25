@@ -76,6 +76,20 @@ Além disso, existem variações de **4x, 8x e 16x**, que indicam quantas linhas
   “Rasgo” na imagem causado pela falta de sincronização entre a placa de vídeo e o monitor.  
   - Soluções: ativar **V-Sync**, **FreeSync** (AMD) ou **G-Sync** (NVIDIA).  
 
+ 🏷️ Classificação das Placas de Vídeo (NVIDIA)
+
+- **XX50 → Básico / Entrada**  
+  Para jogos leves, eSports e uso geral.  
+
+- **XX60 → Intermediária-Básica**  
+  Bom custo-benefício, roda a maioria dos jogos em qualidade média/alta.  
+
+- **XX70 → Intermediária Verdadeira**  
+  Excelente desempenho em jogos AAA em alta qualidade.  
+
+- **XX80 → Topo de linha / Forte**  
+  Placas de alto desempenho, ideais para 2K, 4K e Ray Tracing pesado.  
+
 
 # Placa Mãe
  🖥️ Placas-Mãe para AMD  
