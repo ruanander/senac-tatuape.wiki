@@ -1,6 +1,6 @@
 Objetivo da aula de hoje: 25/08/2025
 
-#01_ Técnico em Informática Tarde
+## 01_ Técnico em Informática Tarde
 
 a) 1200hs +- 2 anos de curso;
 b) 100% Presencial
@@ -33,9 +33,9 @@ UC-1: Básico de Hardware
 --------------------------------------
 K) Nome da Turma: TEI-04-2025
 
-#02_ Cronograma do mês de Agosto/2025
+02_ Cronograma do mês de Agosto/2025
 
-#03_ Cadastro nos Sites (Ferramentas)
+03_ Cadastro nos Sites (Ferramentas)
 a) Site do SENAC São Paulo - OK
 	Site: https://www.sp.senac.br/
 	Usuário / senha: 
@@ -56,14 +56,14 @@ e) Site Netacad (Cisco)
 	Criar uma conta pessoal
 
 f) IA (AI):
-	#01_ https://chatgpt.com/
+	01_ https://chatgpt.com/
 	Quem é Robson Vaamonde
 	(dica sempre se logar)
 	
-	#02_ https://gemini.google.com/
+	02_ https://gemini.google.com/
 	Quem é Robson Vaamonde
 	(dica sempre se logar)
 
-	#03_ https://copilot.microsoft.com/
+	03_ https://copilot.microsoft.com/
 	Quem é Robson Vaamonde
 	(dica sempre se logar @senacsp.edu.br)
