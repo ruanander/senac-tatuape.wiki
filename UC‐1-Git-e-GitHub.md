@@ -72,7 +72,8 @@ f) IA (AI):
 Objetivo da aula de hoje: 27/08/2025
 
 18/09 - Quinta - Festa!!!!!!!!!!!
-#01_ Apresentação da Turma
+
+## 01_ Apresentação da Turma
 
 
 a) Nome
