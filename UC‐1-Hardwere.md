@@ -62,9 +62,19 @@ Além disso, existem variações de **4x, 8x e 16x**, que indicam quantas linhas
 
 ---
 
-- DLSS,FSR,XRS: Aumenta o FPS (Taxa de Quadros) 
-- Frame Generation: cria quadros feitos por IA, mas aumenta a latência (Demora da resposta dos comandos) Aconselhado a usar somente quando o FPS normal for 60 ou mais 
-- Tearing: é um rasgo na tela de quadro, pode ser ajustado se você ativar V-sync ou Free sync
+ ⚙️ Tecnologias de Vídeo e Otimização
+
+- **DLSS (NVIDIA), FSR (AMD), XESS (Intel):**  
+  Técnicas de upscaling que aumentam a taxa de quadros (FPS) renderizando o jogo em resolução menor e ampliando por IA.  
+
+- **Frame Generation:**  
+  Cria **quadros extras com IA**, aumentando o FPS aparente.  
+  - 🚨 Porém, **aumenta a latência** (resposta dos comandos).  
+  - Recomendado usar apenas se o **FPS base já for ≥ 60**.  
+
+- **Tearing:**  
+  “Rasgo” na imagem causado pela falta de sincronização entre a placa de vídeo e o monitor.  
+  - Soluções: ativar **V-Sync**, **FreeSync** (AMD) ou **G-Sync** (NVIDIA).  
 
 
 # Placa Mãe
