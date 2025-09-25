@@ -2,15 +2,15 @@ Objetivo da aula de hoje: 25/08/2025
 
 ## 01_ Técnico em Informática Tarde
 
- a) 1200hs +- 2 anos de curso;
- b) 100% Presencial
- c) Seg, Ter, Qua, Qui e Sex: 
- d) 13:30hs até 17:30hs - 4hs
- e) 25% Faltas - 300hs - 75 dias
- f) UC - Unidade Curricular: 16
+   a-1200hs +- 2 anos de curso;
+   b-100% Presencial
+   c-Seg, Ter, Qua, Qui e Sex: 
+   d-13:30hs até 17:30hs - 4hs
+   e-25% Faltas - 300hs - 75 dias
+   f-UC - Unidade Curricular: 16
 	Exemplo: UC-1: 84hs 21hs - 5 dias
- g) Intervalo: 15hs - 15/20m - 17:30hs
- h) Refeitório / Lanchonete
+   g-Intervalo: 15hs - 15/20m - 17:30hs
+   h-Refeitório / Lanchonete
 -------------------------------------
 UC-1: Básico de Hardware
 	  Básico de Elétrica
