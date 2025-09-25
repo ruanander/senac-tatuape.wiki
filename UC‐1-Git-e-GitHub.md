@@ -133,3 +133,19 @@ https://www.youtube.com/watch?v=VBxmsmPK60s
 
 #07_ Envio de toda a documentação para a o Github
 	a) Enviar as documentações da aula para o respositório do curso
+
+## Objetivo da aula de hoje: 03/09/2025
+
+#01_ Criar uma conta no LinkedIn (Não é OBRIGATÓRIO)
+Link: https://br.linkedin.com/ - OK
+
+#03_ Acessar o Github (Criar o Repositório ESPECIAL)
+	a) DESAFIO: Utilizar a IA (AI) para personalizar o seu repositório - OK
+
+#04_ Acessar o Tinkercad (Conhecer a criar Circuitos Básicos)
+	a) Acessar a plataformar e conhecer os recursos de criação de Circuitos Elétricos e Eletrônicos
+
+#06_ Envio da documentação para a o Github
+	a) Enviar as documentações da aula para o respositório do curso, no diretório da aula criado anteriormente.
+	PRINT - SALVAR COM A EXTENSÃO: PNG
+	Diretório: 02-EletricaBasica
