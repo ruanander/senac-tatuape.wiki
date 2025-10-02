@@ -90,11 +90,11 @@ Além disso, existem variações de **4x, 8x e 16x**, que indicam quantas linhas
 - **XX80 → Topo de linha / Forte**  
   Placas de alto desempenho, ideais para 2K, 4K e Ray Tracing pesado.  
 
-## Placa de Vídeo NVIDIA
+ Placa de Vídeo NVIDIA
 
 N - Super - TI
 
-## Placa de Vídeo AMD
+ Placa de Vídeo AMD
 
 N - XT - XTX
 
