@@ -188,19 +188,63 @@ N - XT - XTX
 - Quanto **menor o transistor**, menor a geração de calor.  
 - Processadores com transistores menores são **mais rápidos, mais eficientes e com maior desempenho**.  
 
- ## MEMORIA RAM
 
-a memoria ram serve para carregar o que está sendo usando no PC
+##  Memória RAM
 
-memoria virtual: é quando você ultrapassa o maximo de GB na memoria ram, é um processo que a memoria libera espaço transferindo GB para o HD (isso causa Lentidão no PC)
+A **memória RAM** serve para carregar os dados e programas em uso no PC.  
+Ela é fundamental para o desempenho do sistema, já que funciona muito mais rápido que o HD ou SSD.  
 
-Quando o PC Tem grafico integrado parte da memoria vai para o Grafico integrado
+---
 
-Rank: Rank 2 são as memorias que tem chips nos dois lados do encache da memoria, Rank 1 são as memorias que tem chip só de um lado (Rank 1 é melhor que Rank 2)
+ 📌 Memória Virtual
+- Quando a RAM fica cheia, o sistema transfere parte dos dados para o **HD/SSD** (swap).  
+- Isso libera espaço, mas causa **lentidão**, pois o disco é muito mais lento que a RAM.  
 
-Dual Channel: serve para duas memorias trabalharem ou mesmo tempo 
+---
 
-OBS: se uma das memorias ter mais frequencia que a outra a maior vai diminuir a frequencia para se igualar com a menor 
+ 🎮 RAM e Gráficos Integrados
+- Em PCs com **gráficos integrados**, parte da memória RAM é reservada para a GPU.  
+- Isso reduz a quantidade de RAM disponível para o sistema.  
 
-OBS: recomendado usar 1 memoria somente se decidir econimizar ou se for comprar um na hora e outro quando conseguir o dinheiro
+---
+
+ 🧩 Rank (Organização dos Chips)
+- **Rank 1 (Single Rank):** chips em apenas um lado do módulo (mais rápido).  
+- **Rank 2 (Dual Rank):** chips dos dois lados (pode ser um pouco mais lento).  
+
+---
+
+ ⚡ Dual Channel
+- Faz **duas memórias trabalharem em paralelo**, dobrando a largura de banda.  
+- Regras:  
+  - Em **placas com 4 slots**, deve-se colocar os pentes em canais diferentes (normalmente alternados, ex.: slots 1 e 3).  
+  - Em **placas com 2 slots**, basta instalar nos dois.  
+
+📌 **Observações:**
+- Se um pente tiver **frequência maior**, ele vai se ajustar para igualar à menor.  
+- É possível usar **apenas 1 pente** (Single Channel), mas perde-se desempenho.  
+- Ideal comprar os pentes juntos, do mesmo modelo e frequência.  
+
+---
+
+ 🛠️ Compatibilidade
+- **AM4 = DDR4**  
+- **AM5 = DDR5**  
+
+---
+
+ ⏱️ Latência (CL)
+- **CL (CAS Latency):** tempo de resposta da memória.  
+- Quanto **menor o CL**, mais rápida é a RAM.  
+
+---
+
+ 📊 Resumindo
+| Recurso | O que faz | Observação |
+|---------|-----------|-------------|
+| Memória Virtual | Usa HD/SSD como RAM extra | Causa lentidão |
+| Dual Channel | Dobrar largura de banda | Exige pares corretos |
+| Rank 1 | Chips em 1 lado | Melhor desempenho |
+| Rank 2 | Chips em 2 lados | Pouco mais lento |
+| CL | Latência da RAM | Menor = melhor |
 
