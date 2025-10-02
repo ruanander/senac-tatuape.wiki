@@ -187,3 +187,20 @@ N - XT - XTX
  🔬 Transistores  
 - Quanto **menor o transistor**, menor a geração de calor.  
 - Processadores com transistores menores são **mais rápidos, mais eficientes e com maior desempenho**.  
+
+ ## MEMORIA RAM
+
+a memoria ram serve para carregar o que está sendo usando no PC
+
+memoria virtual: é quando você ultrapassa o maximo de GB na memoria ram, é um processo que a memoria libera espaço transferindo GB para o HD (isso causa Lentidão no PC)
+
+Quando o PC Tem grafico integrado parte da memoria vai para o Grafico integrado
+
+Rank: Rank 2 são as memorias que tem chips nos dois lados do encache da memoria, Rank 1 são as memorias que tem chip só de um lado (Rank 1 é melhor que Rank 2)
+
+Dual Channel: serve para duas memorias trabalharem ou mesmo tempo 
+
+OBS: se uma das memorias ter mais frequencia que a outra a maior vai diminuir a frequencia para se igualar com a menor 
+
+OBS: recomendado usar 1 memoria somente se decidir econimizar ou se for comprar um na hora e outro quando conseguir o dinheiro
+
