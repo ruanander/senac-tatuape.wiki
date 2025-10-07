@@ -248,3 +248,54 @@ Ela é fundamental para o desempenho do sistema, já que funciona muito mais rá
 | Rank 2 | Chips em 2 lados | Pouco mais lento |
 | CL | Latência da RAM | Menor = melhor |
 
+# Armazenamento
+
+O armazenamento é responsável por **guardar os dados**, como o sistema operacional, programas, jogos e arquivos pessoais.
+
+---
+
+ ⚙️ Principais Características
+
+- **RPM (Rotações por Minuto):**  
+  Indica a **velocidade de leitura e gravação** do disco.  
+  Quanto maior o número de RPM, **mais rápido o acesso aos dados**.
+
+- **TB / GB (Capacidade):**  
+  Medem o **tamanho total de armazenamento**.  
+  - **1 TB = 1024 GB**
+
+---
+
+ 🔋 Tipos de Armazenamento
+
+ 🧠 **SSD (Solid State Drive)**
+- Utiliza **chips de memória flash**, sem partes móveis.  
+- Muito mais **rápido e silencioso** que o HD.  
+- Ideal para:
+  - Jogos  
+  - Programas de trabalho  
+  - Sistema operacional  
+- **Vantagens:** inicialização e carregamento extremamente rápidos.  
+
+---
+
+ 💿 **HDD (Hard Disk Drive)**
+- É **mecânico**, com partes móveis internas (discos e agulha de leitura).  
+- Tem **maior capacidade** por um preço mais baixo.  
+- Ideal para:
+  - **Backup de dados**  
+  - Armazenar **grandes quantidades de arquivos**  
+- **Desvantagens:** mais lento e barulhento.  
+
+---
+
+ 📊 Comparativo Rápido
+
+| Tipo | Velocidade | Durabilidade | Preço | Ideal Para |
+|------|-------------|---------------|--------|-------------|
+| **SSD** | ⚡ Muito alta | Alta | 💰 Mais caro | Jogos, SO e desempenho |
+| **HDD** | 🐢 Baixa | Média | 💸 Mais barato | Backup e arquivos grandes |
+
+---
+
+📌 **Dica:** o ideal é **combinar** um SSD (para o sistema e programas) com um HDD (para armazenamento de dados). 
