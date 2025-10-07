@@ -189,7 +189,7 @@ N - XT - XTX
 - Processadores com transistores menores são **mais rápidos, mais eficientes e com maior desempenho**.  
 
 
-##  Memória RAM
+# Memória RAM
 
 A **memória RAM** serve para carregar os dados e programas em uso no PC.  
 Ela é fundamental para o desempenho do sistema, já que funciona muito mais rápido que o HD ou SSD.  
