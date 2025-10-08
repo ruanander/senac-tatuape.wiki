@@ -313,3 +313,77 @@ O armazenamento é responsável por **guardar os dados**, como o sistema operaci
 - **NAND:**  
   É o tipo de **memória flash** usada em **SSDs, cartões de memória e celulares**.  
   Armazena dados de forma **não volátil** (ou seja, **não apaga ao desligar o dispositivo**).  
+
+# Fonte de Alimentação (PSU)
+
+A **fonte de alimentação** é o componente responsável por **converter a energia da tomada (AC)** em **energia contínua (DC)**, usada pelos componentes do computador — como a placa-mãe, CPU, GPU e armazenamento.  
+
+Uma fonte de qualidade é essencial para **garantir estabilidade, segurança e durabilidade** do PC.
+
+---
+
+ ⚠️ Observações Importantes
+
+- **Fontes com chave manual 110V / 220V** são **antigas e pouco seguras**.  
+  🔸 **Evite esse tipo de fonte.** Prefira fontes **Full Range** (automáticas), que se ajustam sozinhas à voltagem.
+
+---
+
+ 🏅 Certificações de Eficiência
+
+Fontes de boa qualidade possuem **selos de eficiência energética**, que indicam o quanto da energia recebida é realmente aproveitada (sem desperdício em calor).
+
+ **Certificação 80 Plus**
+
+| Nível | Eficiência Mínima | Observação |
+|-------|--------------------|-------------|
+| **White** | 80% | Básica |
+| **Bronze** | 82%–85% | Boa eficiência e custo-benefício |
+| **Silver** | 85%–88% | Razoável, mas pouco comum |
+| **Gold** | 87%–90% | Excelente equilíbrio entre custo e desempenho |
+| **Platinum** | 90%–92% | Alta eficiência |
+| **Titanium** | 94%+ | Topo de linha, para PCs profissionais |
+
+---
+
+ **Certificação Cybenetics**
+
+A **Cybenetics** é uma empresa independente que realiza **testes mais rigorosos** do que o 80 Plus.
+
+| Nível | Faixa de Eficiência | Observação |
+|--------|----------------------|-------------|
+| **Bronze** | Boa eficiência | Testes mais detalhados |
+| **Silver** | Melhor controle de ruído e eficiência |
+| **Gold** | Excelente performance |
+| **Platinum** | Muito eficiente |
+| **Titanium** | Extremamente eficiente |
+| **Diamond** | Nível máximo, raríssimo |
+
+💡 **Dica:** Se a fonte tiver **certificação Cybenetics**, é um bom sinal de **alta qualidade e confiabilidade.**
+
+---
+
+ ⚙️ Eficiência Ideal
+
+- A fonte tem **melhor eficiência quando trabalha em cerca de 50% da carga total.**
+  - Exemplo: uma **fonte de 600W** é mais eficiente quando o PC consome cerca de **300W**.  
+- Isso aumenta a **vida útil**, reduz o **ruído da ventoinha** e **diminui o consumo de energia.**
+
+---
+
+ ❗ Evite Fontes Genéricas
+
+Fontes sem certificação e com materiais de baixa qualidade podem:
+- Superaquecer e queimar componentes;
+- Fornecer tensão instável;
+- Reduzir o desempenho geral do PC.
+
+🔌 **Sempre opte por marcas conhecidas e certificadas.**
+
+---
+
+ 🧠 Dica Final
+
+- Escolha **fontes de 80 Plus Bronze ou superior**;  
+- Prefira **Full Range (automáticas)**;  
+- E sempre verifique o **selo de certificação** (80 Plus ou Cybenetics) antes da compra.
