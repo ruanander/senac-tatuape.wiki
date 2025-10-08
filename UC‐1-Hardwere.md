@@ -314,7 +314,7 @@ O armazenamento é responsável por **guardar os dados**, como o sistema operaci
   É o tipo de **memória flash** usada em **SSDs, cartões de memória e celulares**.  
   Armazena dados de forma **não volátil** (ou seja, **não apaga ao desligar o dispositivo**).  
 
-# Fonte de Alimentação (PSU)
+# Fonte de Alimentação
 
 A **fonte de alimentação** é o componente responsável por **converter a energia da tomada (AC)** em **energia contínua (DC)**, usada pelos componentes do computador — como a placa-mãe, CPU, GPU e armazenamento.  
 
