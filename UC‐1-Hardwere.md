@@ -299,3 +299,14 @@ O armazenamento é responsável por **guardar os dados**, como o sistema operaci
 ---
 
 📌 **Dica:** o ideal é **combinar** um SSD (para o sistema e programas) com um HDD (para armazenamento de dados). 
+
+---
+
+🔍 Especificações Importantes
+
+- **MTBF (Mean Time Between Failures)** → tempo médio entre falhas (mede a confiabilidade).  
+- **TBW (Terabytes Written)** → quantidade total de dados que podem ser gravados durante a vida útil do SSD.  
+
+⚠️ **Aviso:**  
+- **Nunca desfragmente um SSD!** Isso consome ciclos de gravação e pode **reduzir a vida útil** do dispositivo.  
+- Para verificar a **saúde do SSD**, use o programa gratuito **CrystalDiskInfo**.
