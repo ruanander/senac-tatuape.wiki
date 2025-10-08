@@ -310,3 +310,6 @@ O armazenamento é responsável por **guardar os dados**, como o sistema operaci
 ⚠️ **Aviso:**  
 - **Nunca desfragmente um SSD!** Isso consome ciclos de gravação e pode **reduzir a vida útil** do dispositivo.  
 - Para verificar a **saúde do SSD**, use o programa gratuito **CrystalDiskInfo**.
+- **NAND:**  
+  É o tipo de **memória flash** usada em **SSDs, cartões de memória e celulares**.  
+  Armazena dados de forma **não volátil** (ou seja, **não apaga ao desligar o dispositivo**).  
