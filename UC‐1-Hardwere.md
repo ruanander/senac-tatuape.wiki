@@ -448,8 +448,48 @@ Além da aparência, ele influencia **na refrigeração, organização dos cabos
 
 ---
 
-# Cooler 
+# ❄️ Cooler
 
-Water Cooler/Air Cooler: Air cooler esfria com vento (faz mais barulho, mais geralmente é menor), Water cooler esfria com agua (não faz tanto barulho, mais geralmente Maior)
+O **cooler** é o responsável por **resfriar o processador (CPU)**, evitando o superaquecimento e mantendo o desempenho estável durante o uso do PC.
 
- 
+---
+
+ 💧 Tipos de Cooler
+
+ 🌀 **Air Cooler**
+- Utiliza **ventoinhas (fans)** e **dissipadores de alumínio ou cobre** para remover o calor.  
+- Faz **mais barulho**, mas é **fácil de instalar** e **requer menos manutenção**.  
+- Geralmente **menor** e **mais barato**.
+
+**Vantagens:**
+- Instalação simples.  
+- Boa durabilidade.  
+- Custo-benefício.
+
+**Desvantagens:**
+- Pode gerar mais ruído.  
+- Ocupa espaço próximo da memória RAM.
+
+---
+
+ 💦 **Water Cooler**
+- Usa **líquido refrigerante** e uma **bomba d’água** para resfriar o processador.  
+- É **mais silencioso** e **eficiente**, ideal para **processadores potentes**.  
+- Costuma ser **maior** e exige **instalação mais cuidadosa**.
+
+**Vantagens:**
+- Maior eficiência térmica.  
+- Visual mais limpo e moderno.  
+- Menos ruído (em modelos de qualidade).
+
+**Desvantagens:**
+- Preço mais alto.  
+- Risco mínimo de vazamento.  
+- Requer mais espaço no gabinete.
+
+---
+
+ ⚙️ Observações
+- **Water Cooler** → esfria com **água**, **silencioso**, mas **maior**.  
+- **Air Cooler** → esfria com **vento**, **mais barulhento**, porém **compacto**.  
+- **Mantenha o cooler limpo** e verifique periodicamente a **temperatura do processador**.
