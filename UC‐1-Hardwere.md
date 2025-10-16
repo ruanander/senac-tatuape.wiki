@@ -392,7 +392,7 @@ Fontes sem certificação e com materiais de baixa qualidade podem:
 
 ---
 
-## 🧩 Formatos de Fonte
+ 🧩 Formatos de Fonte
 
 | Tipo | Tamanho | Características |
 |------|----------|------------------|
@@ -404,10 +404,52 @@ Fontes sem certificação e com materiais de baixa qualidade podem:
 
 ---
 
-## 🧮 Calculadora de Potência Recomendada
+ 🧮 Calculadora de Potência Recomendada
 
 Antes de comprar uma fonte, calcule o **consumo total (Watts)** do seu computador.
 
 🔗 **Site recomendado:** [PC-Builds Power Supply Calculator](https://pc-builds.com/pt/power-supply-calculator)
 
 💡 Dica: sempre compre uma fonte **com pelo menos 20% a mais** de potência do que o necessário — isso garante **folga e estabilidade** no sistema.
+ 
+---
+
+# 🖥️ Gabinete
+
+O **gabinete** é a estrutura que abriga todos os componentes do computador, como a placa-mãe, fonte, armazenamento e ventoinhas.  
+Além da aparência, ele influencia **na refrigeração, organização dos cabos e compatibilidade** dos componentes.
+
+---
+
+⚙️ Cuidados e Recomendações
+
+- 🔍 **Verifique sempre o tamanho dos componentes** (placa-mãe, placa de vídeo, fonte e cooler) antes da compra.  
+- 🧊 **Um gabinete maior** costuma oferecer:
+  - Melhor **fluxo de ar** (refrigeração);
+  - Mais **espaço interno** para upgrades futuros;
+  - Instalação mais **fácil e organizada**.
+
+---
+
+ 🧩 Tamanhos de Gabinete
+
+| Tipo | Compatibilidade | Tamanho da Placa-Mãe | Indicado para |
+|------|------------------|----------------------|----------------|
+| **Mini Tower** | Pequeno | Mini-ITX / Micro-ATX | PCs básicos ou compactos |
+| **Mid Tower** | Médio | ATX / Micro-ATX / Mini-ITX | Padrão mais comum |
+| **Full Tower** | Grande | E-ATX / ATX | PCs potentes e com refrigeração avançada |
+
+---
+
+ 💡 Observações
+
+- **OBS 1:** Sempre verifique o **comprimento máximo da placa de vídeo** e a **altura do cooler do processador**.  
+- **OBS 2:** É **recomendado comprar um gabinete grande**, especialmente se pretende fazer upgrades ou usar refrigeração líquida no futuro.
+
+---
+
+# Cooler 
+
+Water Cooler/Air Cooler: Air cooler esfria com vento (faz mais barulho, mais geralmente é menor), Water cooler esfria com agua (não faz tanto barulho, mais geralmente Maior)
+
+ 
