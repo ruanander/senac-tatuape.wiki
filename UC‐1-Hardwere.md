@@ -387,3 +387,27 @@ Fontes sem certificação e com materiais de baixa qualidade podem:
 - Escolha **fontes de 80 Plus Bronze ou superior**;  
 - Prefira **Full Range (automáticas)**;  
 - E sempre verifique o **selo de certificação** (80 Plus ou Cybenetics) antes da compra.
+- E calcule a potência ideal no site:  
+  👉 [https://pc-builds.com/pt/power-supply-calculator](https://pc-builds.com/pt/power-supply-calculator)
+
+---
+
+## 🧩 Formatos de Fonte
+
+| Tipo | Tamanho | Características |
+|------|----------|------------------|
+| **SFX** | Menor | Ideal para gabinetes compactos (mini-ITX) |
+| **SFX-L** | Média | Um pouco maior que a SFX, mais silenciosa |
+| **ATX** | Padrão | Mais comum em gabinetes médios e grandes |
+
+💡 *O formato não altera o desempenho, apenas o tamanho físico e o tipo de gabinete compatível.*
+
+---
+
+## 🧮 Calculadora de Potência Recomendada
+
+Antes de comprar uma fonte, calcule o **consumo total (Watts)** do seu computador.
+
+🔗 **Site recomendado:** [PC-Builds Power Supply Calculator](https://pc-builds.com/pt/power-supply-calculator)
+
+💡 Dica: sempre compre uma fonte **com pelo menos 20% a mais** de potência do que o necessário — isso garante **folga e estabilidade** no sistema.
