@@ -414,7 +414,7 @@ Antes de comprar uma fonte, calcule o **consumo total (Watts)** do seu computado
  
 ---
 
-# 🖥️ Gabinete
+# Gabinete
 
 O **gabinete** é a estrutura que abriga todos os componentes do computador, como a placa-mãe, fonte, armazenamento e ventoinhas.  
 Além da aparência, ele influencia **na refrigeração, organização dos cabos e compatibilidade** dos componentes.
@@ -448,7 +448,7 @@ Além da aparência, ele influencia **na refrigeração, organização dos cabos
 
 ---
 
-# ❄️ Cooler
+# Cooler
 
 O **cooler** é o responsável por **resfriar o processador (CPU)**, evitando o superaquecimento e mantendo o desempenho estável durante o uso do PC.
 
