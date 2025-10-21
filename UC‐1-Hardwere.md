@@ -493,3 +493,30 @@ O **cooler** é o responsável por **resfriar o processador (CPU)**, evitando o 
 - **Water Cooler** → esfria com **água**, **silencioso**, mas **maior**.  
 - **Air Cooler** → esfria com **vento**, **mais barulhento**, porém **compacto**.  
 - **Mantenha o cooler limpo** e verifique periodicamente a **temperatura do processador**.
+
+---
+
+# 🧾 OS (Ordem de Serviço)
+
+A **OS** é um documento essencial no atendimento técnico, usado para **registrar todas as informações** sobre o serviço realizado em um computador ou equipamento.
+
+---
+
+ 📋 Função da OS
+- Registrar o **estado do equipamento** no momento da entrega.  
+- Descrever **defeitos relatados pelo cliente**.  
+- Especificar **procedimentos realizados** e **peças trocadas**.  
+- Servir como **comprovante de serviço** e **proteção legal** para o técnico e o cliente.
+
+---
+
+ 🧠 Importância
+- Evita **mal-entendidos** sobre danos, defeitos ou componentes.  
+- Garante **transparência e confiança** no serviço prestado.  
+- Facilita o **controle e histórico de manutenção** do equipamento.
+
+---
+
+ 🛠️ Dica
+> Sempre anote **cada detalhe da máquina do cliente** — marca, modelo, número de série, componentes e condições físicas.  
+> Isso evita **problemas futuros** e demonstra **profissionalismo**.
