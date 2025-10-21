@@ -496,7 +496,7 @@ O **cooler** é o responsável por **resfriar o processador (CPU)**, evitando o 
 
 ---
 
-# 🧾 OS (Ordem de Serviço)
+# OS (Ordem de Serviço)
 
 A **OS** é um documento essencial no atendimento técnico, usado para **registrar todas as informações** sobre o serviço realizado em um computador ou equipamento.
 
