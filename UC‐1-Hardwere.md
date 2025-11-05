@@ -520,3 +520,59 @@ A **OS** é um documento essencial no atendimento técnico, usado para **registr
  🛠️ Dica
 > Sempre anote **cada detalhe da máquina do cliente** — marca, modelo, número de série, componentes e condições físicas.  
 > Isso evita **problemas futuros** e demonstra **profissionalismo**.
+
+---
+
+# Sistema Operacional
+
+O **Sistema Operacional (SO)** é o software que gerencia todo o hardware do computador e permite que o usuário interaja com ele.  
+Os mais comuns atualmente são o **Windows** e o **Linux**.
+
+---
+
+ 🪟 Instalação do Windows
+
+Ao instalar o Windows em um PC do cliente:
+
+- **Não baixe o ISO diretamente.**  
+  Use a ferramenta oficial **“Criar Mídia do Windows”** (Media Creation Tool).
+- Utilize um **pen-drive compatível** (8GB ou mais) e crie a mídia de instalação.
+- Configure o **pen-drive como prioridade de boot** na BIOS/UEFI.
+- O arquivo **ISO** é uma imagem de CD usada apenas se for gravar em disco.
+
+---
+
+ ⚙️ Tipos de Sistema
+
+| Tipo | Indicação |
+|------|------------|
+| **32 Bits (x86)** | PCs antigos, com até 4GB de RAM |
+| **64 Bits (x64)** | PCs modernos, suporta mais de 4GB de RAM |
+
+---
+
+ 🔧 Drivers
+
+Os **drivers** são programas que fazem o sistema operacional **reconhecer e controlar** os componentes do computador, como:
+
+- Placa de vídeo  
+- Processador  
+- Teclado  
+- Placa de rede  
+- Áudio e outros periféricos
+
+---
+
+ 🧩 Verificação de Drivers
+
+Para verificar se há drivers ausentes ou com erro:
+
+1. Abra o **Gerenciador de Dispositivos**.  
+2. Procure por **ícones de exclamação amarela (⚠️)** — indicam problemas.  
+3. Se houver, instale o driver correto pelo site oficial do fabricante ou via **Windows Update**.
+
+---
+
+ 💡 Dica
+> Sempre instale os drivers mais recentes e originais do fabricante da placa-mãe ou do componente.  
+> Isso melhora o **desempenho**, a **estabilidade** e evita **conflitos de hardware**.
