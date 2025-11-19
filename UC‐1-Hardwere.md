@@ -576,3 +576,28 @@ Para verificar se há drivers ausentes ou com erro:
  💡 Dica
 > Sempre instale os drivers mais recentes e originais do fabricante da placa-mãe ou do componente.  
 > Isso melhora o **desempenho**, a **estabilidade** e evita **conflitos de hardware**.
+
+---
+
+# 📦 Drivers
+
+## 🔧 O que são drivers?
+Drivers são programas responsáveis por fazer o Windows **entender e controlar o hardware** do computador.
+
+Eles informam ao sistema operacional como cada componente deve funcionar, como por exemplo:
+- Placa de vídeo  
+- Processador  
+- Placa-mãe  
+- Teclado  
+- Mouse  
+- Impressora  
+- Placa de som  
+- Placa de rede  
+
+Sem o driver correto, o Windows **não sabe usar o hardware** da forma adequada.
+
+---
+
+# 🧐 Como saber se o driver está faltando?
+
+1. Abra o **Gerenciador de Dispositivos**:
