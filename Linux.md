@@ -1,4 +1,4 @@
-#Objetivo da aula de hoje: 05/11/2025
+## Objetivo da aula de hoje: 05/11/2025
 
 01_ Se autenticar com a sua conta no Github
 02_ Material das aulas de GNU/Linux Desktop
