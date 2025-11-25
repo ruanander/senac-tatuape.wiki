@@ -1,4 +1,4 @@
-✅ Observações Importantes
+## Observações Importantes
 1. Sempre criar MÍDIA de instalação
 
 Para instalar sistemas operacionais NÃO baixe o arquivo ISO e coloque dentro do pendrive manualmente.
@@ -8,7 +8,7 @@ Use sempre a ferramenta “Criar mídia”, pois ela faz:
 ✔ Criação do setor de boot
 ✔ Copia os arquivos prontos para instalação
 
-🐧 Linux Mint – Instalação pelo Pendrive
+## Linux Mint – Instalação pelo Pendrive
 Site oficial
 
 https://linuxmint.com/download.php
@@ -33,7 +33,7 @@ Finalize a instalação, reinicie e remova o pendrive.
 
 O Linux Mint já iniciará normalmente.
 
-🪟 Windows 11 – Instalação pelo Pendrive
+## Windows 11 – Instalação pelo Pendrive
 Site oficial
 
 https://www.microsoft.com/pt-br/software-download/windows11
