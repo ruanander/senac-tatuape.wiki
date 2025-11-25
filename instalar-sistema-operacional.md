@@ -37,25 +37,3 @@ O Linux Mint já iniciará normalmente.
 Site oficial
 
 https://www.microsoft.com/pt-br/software-download/windows11
-
-Passo a passo
-
-Insira o pendrive com a mídia criada pelo Media Creation Tool.
-
-Reinicie o PC e dê boot pelo pendrive.
-
-Siga o instalador normalmente:
-
-Idioma
-
-Formato
-
-Instalar
-
-Excluir partições antigas
-
-Criar nova e instalar
-
-Quando terminar, o sistema reinicia sozinho.
-
-Remova o pendrive para evitar reinstalação.
