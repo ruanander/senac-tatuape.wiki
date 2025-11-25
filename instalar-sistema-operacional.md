@@ -1,22 +1,61 @@
-Observações
-1- sempre cria mídia nos sistemas operacionais e coloca no pendrive
+✅ Observações Importantes
+1. Sempre criar MÍDIA de instalação
 
-## linux mint
-site: https://linuxmint.com/download.php
+Para instalar sistemas operacionais NÃO baixe o arquivo ISO e coloque dentro do pendrive manualmente.
+Use sempre a ferramenta “Criar mídia”, pois ela faz:
 
-1- você coloca o pendrive do linux mint
+✔ Formatação correta do pendrive
+✔ Criação do setor de boot
+✔ Copia os arquivos prontos para instalação
 
-2- depois reinicia e coloca para inicia no pendrive
+🐧 Linux Mint – Instalação pelo Pendrive
+Site oficial
 
-3- iniciar o linux e lá instalar linux mint para HD/SSD
+https://linuxmint.com/download.php
 
-4- apagar o sistema operacional no HD/SSD e deixa apenas o sistema linux mint
+Passo a passo
 
-5- depois tira o pendrive e o linux mint vai está pronto para utilizar
+Conecte o pendrive com o Linux Mint já criado (via balenaEtcher, Rufus ou MintStick).
 
-## Windows 11
-site: https://www.microsoft.com/pt-br/software-download/windows11
+Reinicie o computador e escolha Boot pelo pendrive.
 
-1- coloca o pendrive do windows 11
+Na tela inicial, escolha Start Linux Mint (modo live).
 
-2- depois começa a instalação
+Dentro do sistema, clique em Install Linux Mint.
+
+Na etapa do disco:
+
+Escolha "Apagar disco e instalar Linux Mint"
+
+Isso remove o sistema anterior do HD/SSD.
+
+Finalize a instalação, reinicie e remova o pendrive.
+
+O Linux Mint já iniciará normalmente.
+
+🪟 Windows 11 – Instalação pelo Pendrive
+Site oficial
+
+https://www.microsoft.com/pt-br/software-download/windows11
+
+Passo a passo
+
+Insira o pendrive com a mídia criada pelo Media Creation Tool.
+
+Reinicie o PC e dê boot pelo pendrive.
+
+Siga o instalador normalmente:
+
+Idioma
+
+Formato
+
+Instalar
+
+Excluir partições antigas
+
+Criar nova e instalar
+
+Quando terminar, o sistema reinicia sozinho.
+
+Remova o pendrive para evitar reinstalação.
