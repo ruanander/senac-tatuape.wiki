@@ -16,3 +16,69 @@ NTP | 123 | UDP
 <hr><h2>📝 Observações Importantes</h2><ul><li><p><strong>TCP</strong> → Mais lento, porém confiável</p></li><li><p><strong>UDP</strong> → Mais rápido, porém pode perder dados</p></li><li><p><strong>HTTPS sempre que possível</strong> para segurança</p></li><li><p><strong>Conflito de IP</strong> geralmente é resolvido reiniciando o roteador ou ajustando o DHCP</p></li></ul><hr><p>Se quiser, posso:<br>📄 Transformar isso em <strong>PDF</strong><br>📊 Criar um <strong>resumo para prova</strong><br>🧠 Montar um <strong>mapa mental</strong><br>📘 Juntar com seus outros conteúdos de redes</p><p>Só me dizer 👍</p></body></html><!--EndFragment-->
 </body>
 </html>
+
+---
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><p>Perfeito 👍<br>Organizei tudo em um <strong>guia bem estruturado em Markdown</strong>, com linguagem <strong>simples, direta e didática</strong>, ideal para estudo, prova ou prática no <strong>Cisco Packet Tracer</strong>.</p><hr><h1>📡 Explicação dos Comandos Cisco (CLI)</h1><p>Esses comandos são usados para configurar um <strong>roteador Cisco</strong>, tanto no <strong>Cisco Packet Tracer</strong> quanto em equipamentos reais, através da <strong>CLI (Command Line Interface)</strong>.</p><p>Abaixo está a explicação <strong>linha por linha</strong>, do jeito mais claro possível.</p><hr><h2>🔹 Início do Roteador</h2><pre><code class="language-text">Would you like to enter the initial configuration dialog? [yes/no]: no
+</code></pre><ul><li><p>O roteador pergunta se você quer usar o <strong>assistente automático</strong>.</p></li><li><p>Ao responder <strong>no</strong>, você escolhe <strong>configurar tudo manualmente</strong> (recomendado para aprendizado).</p></li></ul><pre><code class="language-text">Press RETURN to get started!
+</code></pre><ul><li><p>Apenas pede para pressionar <strong>Enter</strong> para iniciar.</p></li></ul><hr><h2>🔐 Modos do Roteador (Muito Importante)</h2>
+Modo | Exemplo | Função
+-- | -- | --
+Usuário | Router> | Acesso limitado
+Privilegiado | Router# | Acesso administrativo
+Configuração Global | Router(config)# | Configuração geral
+Linha | Router(config-line)# | Console ou acesso remoto
+Interface | Router(config-if)# | Configuração de portas
+
+<hr><h2>🔑 Entrando no Modo Administrador</h2><pre><code class="language-bash">Router&gt; enable
+</code></pre><ul><li><p>Entra no <strong>modo privilegiado (admin)</strong>.</p></li></ul><pre><code class="language-text">Router#
+</code></pre><hr><h2>⚙️ Entrando no Modo de Configuração</h2><pre><code class="language-bash">Router# configure terminal
+</code></pre><ul><li><p>Permite <strong>alterar as configurações do roteador</strong>.</p></li></ul><pre><code class="language-text">Router(config)#
+</code></pre><hr><h2>👤 Criando Usuário Administrador</h2><pre><code class="language-bash">Router(config)# username cliente privilege 15 secret 123456
+</code></pre><ul><li><p>Cria um usuário local:</p><ul><li><p><code inline="">cliente</code> → nome do usuário</p></li><li><p><code inline="">privilege 15</code> → nível máximo (administrador)</p></li><li><p><code inline="">secret</code> → senha criptografada</p></li></ul></li></ul><hr><h2>🖥️ Configurando Acesso pelo Console</h2><pre><code class="language-bash">Router(config)# line console 0
+</code></pre><ul><li><p>Entra na configuração do <strong>console físico</strong>.</p></li></ul><pre><code class="language-bash">Router(config-line)# login local
+</code></pre><ul><li><p>Obriga login usando os <strong>usuários criados no roteador</strong>.</p></li></ul><pre><code class="language-bash">Router(config-line)# exit
+Router(config)# exit
+</code></pre><ul><li><p>Sai dos modos de configuração.</p></li></ul><hr><h2>💾 Salvando a Configuração</h2><pre><code class="language-bash">Router# write memory
+</code></pre><ul><li><p>Salva tudo na <strong>memória permanente (NVRAM)</strong>.</p></li><li><p>⚠️ Sem esse comando, <strong>todas as configurações se perdem</strong> ao desligar.</p></li></ul><hr><h2>🔓 Login com Usuário Criado</h2><pre><code class="language-text">User Access Verification
+Username: cliente
+Password:
+</code></pre><ul><li><p>Login usando o usuário configurado anteriormente.</p></li></ul><hr><h2>🏷️ Mudando o Nome do Roteador</h2><pre><code class="language-bash">Router(config)# hostname ROperadora
+</code></pre><ul><li><p>Altera o nome do roteador.</p></li><li><p>Facilita a identificação na rede.</p></li></ul><pre><code class="language-text">ROperadora#
+</code></pre><hr><h2>🌐 Configurando Interface de Rede</h2><pre><code class="language-bash">ROperadora(config)# interface gigabitEthernet 0/0
+</code></pre><ul><li><p>Entra na configuração da <strong>porta física</strong>.</p></li></ul><pre><code class="language-bash">ROperadora(config-if)# ip address 192.168.0.2 255.255.255.0
+</code></pre><ul><li><p>Define o <strong>IP do roteador</strong>.</p></li><li><p>Esse IP será o <strong>gateway da rede</strong>.</p></li></ul><pre><code class="language-bash">ROperadora(config-if)# no shutdown
+</code></pre><ul><li><p>Liga a interface (por padrão ela vem desligada).</p></li></ul><pre><code class="language-text">Interface GigabitEthernet0/0, changed state to up
+</code></pre><ul><li><p>Confirma que a porta está ativa.</p></li></ul><hr><h2>📦 Configurando DHCP</h2><h3>🚫 Excluindo o IP do Roteador</h3><pre><code class="language-bash">ROperadora(config)# ip dhcp excluded-address 192.168.0.2
+</code></pre><ul><li><p>Impede que o DHCP entregue o <strong>IP do próprio roteador</strong>.</p></li></ul><hr><h3>🧩 Criando o Pool DHCP</h3><pre><code class="language-bash">ROperadora(config)# ip dhcp pool operadora
+</code></pre><ul><li><p>Cria um <strong>pool DHCP</strong> com nome livre.</p></li></ul><pre><code class="language-bash">ROperadora(dhcp-config)# network 192.168.0.0 255.255.255.0
+</code></pre><ul><li><p>Define a rede que receberá IP automaticamente.</p></li></ul><pre><code class="language-bash">ROperadora(dhcp-config)# default-router 192.168.0.2
+</code></pre><ul><li><p>Define o <strong>gateway padrão</strong> dos clientes.</p></li></ul><pre><code class="language-bash">ROperadora(dhcp-config)# dns-server 8.8.8.8
+</code></pre><ul><li><p>Define o <strong>DNS</strong> (Google).</p></li></ul><hr><h2>✅ Resumo Geral</h2><p>Esse conjunto de comandos:</p><ul><li><p>✔️ Cria usuário administrador</p></li><li><p>✔️ Protege o acesso ao roteador</p></li><li><p>✔️ Configura IP na interface</p></li><li><p>✔️ Ativa a porta de rede</p></li><li><p>✔️ Configura DHCP</p></li><li><p>✔️ Distribui IP automaticamente</p></li><li><p>✔️ Define gateway e DNS</p></li></ul><p>📡 <strong>O roteador está pronto para funcionar como gateway e servidor DHCP da rede.</strong></p><hr><h2>🧪 Exemplo Completo (Resumo Prático)</h2><pre><code class="language-text">Would you like to enter the initial configuration dialog? [yes/no]: no
+Press RETURN to get started!
+
+Router&gt;
+Router&gt; enable
+Router# configure terminal
+Router(config)# username cliente privilege 15 secret 123456
+Router(config)# line console 0
+Router(config-line)# login local
+Router(config-line)# exit
+Router(config)# exit
+Router# write memory
+Router# exit
+</code></pre><pre><code class="language-bash">Router# configure terminal
+Router(config)# hostname ROperadora
+ROperadora(config)# interface gigabitEthernet 0/0
+ROperadora(config-if)# ip address 192.168.0.2 255.255.255.0
+ROperadora(config-if)# no shutdown
+</code></pre><pre><code class="language-bash">ROperadora(config)# ip dhcp excluded-address 192.168.0.2
+ROperadora(config)# ip dhcp pool operadora
+ROperadora(dhcp-config)# network 192.168.0.0 255.255.255.0
+ROperadora(dhcp-config)# default-router 192.168.0.2
+ROperadora(dhcp-config)# dns-server 8.8.8.8
+</code></pre><hr><p>Se quiser, posso:<br>📘 Criar um <strong>resumo para prova</strong><br>🧠 Fazer um <strong>mapa mental</strong><br>🧪 Montar um <strong>laboratório no Packet Tracer</strong><br>📄 Transformar isso em <strong>PDF ou apostila</strong></p><p>Só falar 😄</p></body></html><!--EndFragment-->
+</body>
+</html>
