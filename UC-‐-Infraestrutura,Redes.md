@@ -79,6 +79,3 @@ ROperadora(config)# ip dhcp pool operadora
 ROperadora(dhcp-config)# network 192.168.0.0 255.255.255.0
 ROperadora(dhcp-config)# default-router 192.168.0.2
 ROperadora(dhcp-config)# dns-server 8.8.8.8
-</code></pre><hr><p>Se quiser, posso:<br>📘 Criar um <strong>resumo para prova</strong><br>🧠 Fazer um <strong>mapa mental</strong><br>🧪 Montar um <strong>laboratório no Packet Tracer</strong><br>📄 Transformar isso em <strong>PDF ou apostila</strong></p><p></p></body></html><!--EndFragment-->
-</body>
-</html>
