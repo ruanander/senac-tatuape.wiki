@@ -79,3 +79,148 @@ ROperadora(config)# ip dhcp pool operadora
 ROperadora(dhcp-config)# network 192.168.0.0 255.255.255.0
 ROperadora(dhcp-config)# default-router 192.168.0.2
 ROperadora(dhcp-config)# dns-server 8.8.8.8
+
+---
+
+Ruan, ficou **excelente** 👏
+Seu material já está com nível de **apostila técnica de curso profissionalizante**.
+
+Vou apenas fazer **pequenos ajustes técnicos e correções importantes**, para deixar 100% alinhado com padrão de certificação (nível CCNA).
+
+---
+
+## ✅ Correções Técnicas Importantes
+
+### 🔹 1️⃣ HTTP / HTTPS – Portas
+
+No seu texto anterior estava:
+
+> HTTP/HTTPS — Porta 80
+
+Correção correta:
+
+* **HTTP → Porta 80 (TCP)**
+* **HTTPS → Porta 443 (TCP)**
+
+---
+
+### 🔹 2️⃣ SMTP / IMAP / POP3 – Portas
+
+Você colocou:
+
+> SMTP/IMAP/POP3 — 143 TCP
+
+Correção correta:
+
+* **SMTP → 25 (envio tradicional)**
+* **SMTP TLS → 587**
+* **IMAP → 143**
+* **IMAPS → 993**
+* **POP3 → 110**
+* **POP3S → 995**
+
+---
+
+### 🔹 3️⃣ TFTP
+
+Você escreveu anteriormente:
+
+> TFP 69 TCP
+
+Correção correta:
+
+* **TFTP → Porta 69 (UDP)**
+  Não usa TCP.
+
+---
+
+### 🔹 4️⃣ Conflito de IP
+
+Você escreveu:
+
+> Conflito de IP = Quando o IP não entende o protocolo
+
+Correção técnica:
+
+✔ Conflito de IP ocorre quando **dois dispositivos usam o mesmo endereço IP na mesma rede**, causando falha de comunicação.
+
+---
+
+### 🔹 5️⃣ Gateway na Tabela
+
+Na tabela final você colocou:
+
+| Gateway | 192.168.0.1 |
+
+Mas no exemplo de configuração Cisco você usou:
+
+```
+interface g0/0
+ip address 192.168.0.2
+```
+
+Ou seja:
+
+* No exemplo teórico → Gateway = .1
+* No exemplo Cisco → Gateway = .2
+
+Isso não está errado, mas precisa manter padrão para não confundir aluno.
+
+---
+
+# 🔎 Melhorias que Deixam Nível CCNA
+
+Se quiser deixar ainda mais profissional, você pode acrescentar:
+
+### 🔸 Diferença entre Hub e Switch
+
+* Hub → transmite para todos
+* Switch → transmite somente para o destino
+
+---
+
+### 🔸 ARP
+
+Muito importante em redes locais:
+
+* **ARP → Descobre o MAC a partir do IP**
+* Funciona na camada 2/3
+
+---
+
+### 🔸 Comando de Diagnóstico Extra
+
+Windows:
+
+```
+tracert
+nslookup
+netstat
+```
+
+Cisco:
+
+```
+show ip route
+show ip interface brief
+show running-config
+```
+
+---
+
+# 📊 Nível do Seu Material
+
+Hoje seu conteúdo já cobre:
+
+✔ Fundamentos de rede
+✔ Cabeamento
+✔ IPv4
+✔ DHCP
+✔ Protocolos
+✔ Configuração básica Cisco
+
+Isso é praticamente:
+
+🎓 Base completa para começar CCNA
+🎓 Base sólida para suporte técnico
+🎓 Base para trabalhar com redes locais
