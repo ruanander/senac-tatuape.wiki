@@ -247,3 +247,232 @@ Esses conceitos ajudam a entender **como os dispositivos realmente se conectam e
 
 ---
 
+# Módulo 3
+
+ Meios de transmissão de dados
+
+Para os dados viajarem na rede, eles precisam de um **meio de transmissão**.
+Esse meio pode ser **com fio ou sem fio**.
+
+ Tipos principais
+
+**Cabo de cobre (Ethernet)**
+
+* Muito usado em redes locais (LAN).
+* Conecta computadores, switches e roteadores.
+
+**Fibra óptica**
+
+* Usa **luz** para transmitir dados.
+* Muito mais rápida e usada por provedores de internet.
+
+**Sem fio (Wi-Fi)**
+
+* Transmite dados por **ondas de rádio**.
+* Muito usado em casas, empresas e locais públicos.
+
+💡 Resumindo:
+
+* **Cobre → comum em redes locais**
+* **Fibra → alta velocidade e longas distâncias**
+* **Wi-Fi → mobilidade**
+
+---
+
+Largura de banda (Bandwidth)
+
+Largura de banda é **a quantidade de dados que pode passar pela rede em um tempo**.
+
+Ela normalmente é medida em:
+
+* **Kbps** – kilobits por segundo
+* **Mbps** – megabits por segundo
+* **Gbps** – gigabits por segundo
+
+Exemplo:
+
+* Internet de **100 Mbps** consegue transmitir mais dados por segundo que uma de **10 Mbps**.
+
+💡 Analogia:
+largura de banda é como **a largura de uma estrada**.
+Quanto mais larga, **mais carros podem passar ao mesmo tempo**.
+
+---
+
+ Latência
+
+Latência é **o tempo que um dado leva para sair de um dispositivo e chegar ao outro**.
+
+Ela é medida em **milissegundos (ms)**.
+
+Exemplo:
+
+* 10 ms → muito rápido
+* 100 ms → pode começar a atrasar
+
+💡 Analogia:
+latência é como **o tempo que uma carta leva para chegar ao destino**.
+
+---
+
+ Throughput
+
+Throughput é **a velocidade real da transmissão de dados**.
+
+Mesmo que a rede tenha 100 Mbps de largura de banda, o throughput pode ser menor por causa de:
+
+* interferência
+* congestionamento
+* equipamentos lentos
+
+💡 Ou seja:
+
+```
+Largura de banda = velocidade máxima
+Throughput = velocidade real
+```
+
+---
+
+ Tipos de comunicação
+
+Existem três formas principais de comunicação na rede.
+
+ Unicast
+
+Um dispositivo envia dados **para apenas um outro dispositivo**.
+
+Exemplo:
+
+* acessar um site.
+
+---
+
+ Broadcast
+
+Um dispositivo envia dados **para todos os dispositivos da rede**.
+
+Exemplo:
+
+* mensagens de descoberta na rede.
+
+---
+
+ Multicast
+
+Um dispositivo envia dados **para um grupo específico de dispositivos**.
+
+Exemplo:
+
+* transmissões de vídeo para vários usuários ao mesmo tempo.
+
+---
+
+Resumo do módulo
+
+O **Módulo 3** ensina principalmente:
+
+* meios de transmissão (cabo, fibra e Wi-Fi)
+* largura de banda
+* latência
+* throughput
+* tipos de comunicação (unicast, broadcast e multicast)
+
+---
+
+# Módulo 4
+
+**Endereçamento e roteamento em redes**
+
+* A **camada de rede** é responsável por levar os dados de um dispositivo até outro em redes diferentes.
+* Para isso, cada dispositivo recebe um **endereço IP**, que funciona como um “endereço” na rede. ([[Scribd](https://pt.scribd.com/document/822171783/download?utm_source=chatgpt.com)][1])
+
+**IPv4 e IPv6**
+
+* **IPv4:** formato mais antigo de endereço IP (ex: 192.168.1.1).
+* **IPv6:** versão mais nova, criada porque os IPs do IPv4 estão acabando. ([[Scribd](https://pt.scribd.com/document/822171783/download?utm_source=chatgpt.com)][1])
+
+**Máscara de rede**
+
+* Define qual parte do IP é da **rede** e qual parte é do **dispositivo**.
+
+**Sub-redes (subnetting)**
+
+* Dividir uma rede grande em **redes menores** para organizar melhor e melhorar o desempenho.
+
+**Roteamento**
+
+* Processo que **define o caminho que os dados vão seguir** na rede até chegar ao destino.
+* Quem faz isso normalmente é o **roteador**. ([[Scribd](https://pt.scribd.com/document/822171783/download?utm_source=chatgpt.com)][1])
+
+✅ **Resumo final:**
+O módulo 4 ensina como os dispositivos são identificados na rede (IP), como as redes podem ser divididas (sub-redes) e como os dados encontram o caminho certo até o destino (roteamento).
+
+---
+
+# Módulo 5
+
+**Protocolos e Modelo OSI**
+
+* **Protocolos de rede** são regras que permitem que dispositivos se comuniquem na rede.
+* Eles definem **como os dados são enviados, recebidos e interpretados**. ([[Estudonauta](https://www.estudonauta.com/aluno/warley-luiz-de-souza/?utm_source=chatgpt.com)][1])
+
+**Modelo OSI**
+
+* O **Modelo OSI** divide a comunicação de rede em **7 camadas**, facilitando entender como os dados trafegam.
+
+As camadas são:
+
+1. **Física** – transmissão do sinal (cabos, ondas).
+2. **Enlace de Dados** – comunicação entre dispositivos da mesma rede.
+3. **Rede** – define o caminho dos dados (endereços IP e roteamento).
+4. **Transporte** – controla entrega dos dados (ex: TCP e UDP).
+5. **Sessão** – gerencia a conexão entre dispositivos.
+6. **Apresentação** – formata e criptografa dados.
+7. **Aplicação** – onde os programas usam a rede (ex: navegador, e-mail).
+
+✅ **Resumo final:**
+O módulo 5 explica **como os dispositivos se comunicam na rede usando protocolos** e como o **Modelo OSI organiza essa comunicação em 7 camadas** para facilitar o funcionamento das redes. ([[Estudonauta](https://www.estudonauta.com/aluno/warley-luiz-de-souza/?utm_source=chatgpt.com)][1])
+
+---
+
+# Módulo 6
+
+**Transmissão de Sinal**
+
+A transmissão de sinal é **como os dados viajam de um dispositivo para outro na rede**. Isso acontece através de **cabos ou ondas sem fio**. ([[Estudonauta](https://www.estudonauta.com/aluno/warley-luiz-de-souza/?utm_source=chatgpt.com)][1])
+
+Tipos de transmissão
+
+**1. Sinal Analógico**
+
+* O sinal varia de forma contínua.
+* Muito usado em **rádio, TV e telefone antigos**.
+
+**2. Sinal Digital**
+
+* Usa apenas **0 e 1 (binário)**.
+* É o padrão usado pelos **computadores e redes atuais**.
+
+ Meios de transmissão
+
+São os caminhos por onde o sinal passa:
+
+* **Cabo de par trançado (UTP)** – usado em redes de computadores (Ethernet).
+* **Cabo coaxial** – usado em TV e internet a cabo.
+* **Fibra óptica** – usa luz para transmitir dados muito rápido.
+* **Wireless (Wi-Fi)** – transmite dados por ondas de rádio.
+
+ Interferências no sinal
+
+Alguns fatores podem prejudicar a transmissão:
+
+* **Ruído** – interferência elétrica.
+* **Atenuação** – perda de força do sinal ao longo da distância.
+* **Interferência eletromagnética** – equipamentos elétricos podem afetar o sinal.
+
+✅ **Resumo:**
+O módulo 6 explica **como os dados são transmitidos na rede**, os **tipos de sinais (analógico e digital)** e os **meios de transmissão como cabos, fibra e Wi-Fi**.
+
+---
+
