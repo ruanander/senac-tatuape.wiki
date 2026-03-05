@@ -476,3 +476,99 @@ O módulo 6 explica **como os dados são transmitidos na rede**, os **tipos de s
 
 ---
 
+# Módulo 7
+
+ Endereçamento IP
+
+O **endereço IP** é um número que identifica cada dispositivo dentro de uma rede.
+É como se fosse o **“endereço da casa” do computador na internet**.
+
+Exemplo de IP:
+
+```
+192.168.1.1
+```
+
+Cada dispositivo da rede precisa ter **um IP único** para se comunicar.
+
+---
+
+ IPv4
+
+O **IPv4** é o tipo de IP mais usado.
+
+Características:
+
+* Possui **4 números separados por ponto**
+* Cada número vai de **0 até 255**
+
+Exemplo:
+
+```
+192.168.0.10
+```
+
+Esse tipo de IP possui cerca de **4 bilhões de combinações**. ([[Scribd](https://pt.scribd.com/document/809363368/00-Programa?utm_source=chatgpt.com)][1])
+
+---
+
+ Máscara de Rede
+
+A **máscara de rede** serve para separar:
+
+* **parte da rede**
+* **parte do dispositivo (host)**
+
+Exemplo:
+
+```
+IP: 192.168.1.10
+Máscara: 255.255.255.0
+```
+
+Isso ajuda a identificar **qual rede o dispositivo pertence**.
+
+---
+
+ Gateway
+
+O **Gateway** é o dispositivo que conecta uma rede a outra.
+
+Na maioria das redes, o gateway é **o roteador**.
+
+Exemplo:
+
+```
+Gateway: 192.168.1.1
+```
+
+Ele permite que o computador **acesse outras redes ou a internet**.
+
+---
+
+ DNS
+
+O **DNS (Domain Name System)** converte:
+
+* **nome do site → endereço IP**
+
+Exemplo:
+
+```
+www.google.com → 142.250.78.14
+```
+
+Assim você não precisa decorar números.
+
+---
+
+✅ **Resumo do Módulo 7**
+
+* **IP** → identifica dispositivos na rede
+* **IPv4** → formato mais usado (ex: 192.168.1.1)
+* **Máscara de rede** → separa rede e host
+* **Gateway** → conecta a rede à internet
+* **DNS** → traduz nome de site para IP
+
+---
+
