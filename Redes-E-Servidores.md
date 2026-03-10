@@ -1052,3 +1052,72 @@ O monitoramento é essencial para manter a rede estável, segura e funcionando c
 
 ---
 
+# Módulo 16
+
+ Troubleshooting de rede
+
+Troubleshooting significa **identificar e resolver problemas na rede**.
+
+É o processo usado para descobrir **por que a rede ou um dispositivo não está funcionando corretamente**.
+
+---
+
+ Passos básicos para resolver problemas
+
+1. Identificar o problema  
+2. Analisar a causa  
+3. Testar possíveis soluções  
+4. Resolver o problema  
+5. Verificar se a rede voltou a funcionar
+
+---
+
+ Ferramentas de diagnóstico
+
+Alguns comandos usados para testar a rede:
+
+ ping
+Testa se um dispositivo consegue se comunicar com outro.
+
+Exemplo:
+
+- ping 192.168.1.1
+
+---
+
+ tracert / traceroute
+Mostra o caminho que os dados fazem até o destino.
+
+Exemplo:
+
+tracert google.com
+
+---
+
+ ipconfig
+Mostra informações da rede no computador.
+
+Exemplo:
+
+- ipconfig
+
+
+---
+
+## Problemas comuns em redes
+
+Alguns problemas que podem acontecer:
+
+- cabo desconectado
+- IP configurado errado
+- conflito de IP
+- problema no roteador
+- falha no DNS
+
+---
+
+ Resumo
+
+- troubleshooting é encontrar e corrigir problemas na rede
+- comandos como **ping, tracert e ipconfig** ajudam no diagnóstico
+- problemas comuns envolvem IP, cabos e configuração da rede
