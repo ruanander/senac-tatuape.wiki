@@ -792,3 +792,66 @@ Definindo o grupo EtherChannel:
 - EtherChannel junta várias portas em uma conexão lógica
 - aumenta velocidade e redundância
 - usa protocolos PAgP ou LACP
+
+---
+
+# Módulo 12
+
+ WLAN (Rede sem fio)
+
+WLAN significa **Wireless Local Area Network**, ou seja, **rede local sem fio**.
+
+Ela permite conectar dispositivos à rede **sem usar cabo**, usando **Wi-Fi**. :contentReference[oaicite:0]{index=0}
+
+Exemplos de dispositivos que usam WLAN:
+- notebook
+- celular
+- tablet
+- smart TV
+
+---
+
+ Access Point (AP)
+
+O **Access Point** é o equipamento que **permite conexão Wi-Fi na rede**.
+
+Ele conecta dispositivos sem fio à rede cabeada.
+
+Função:
+- transmitir sinal Wi-Fi
+- permitir conexão de dispositivos wireless
+
+---
+
+ SSID
+
+SSID é o **nome da rede Wi-Fi**.
+
+Exemplo:
+
+Rede_Wifi_Casa  
+Internet_Empresa  
+
+É o nome que aparece quando você procura redes para conectar.
+
+---
+
+ Segurança da rede Wi-Fi
+
+Para proteger a rede sem fio, usamos **criptografia**.
+
+Tipos comuns:
+
+- **WEP** → antigo e inseguro  
+- **WPA** → mais seguro que WEP  
+- **WPA2 / WPA3** → mais seguros e usados atualmente
+
+---
+
+ Resumo
+
+- WLAN é uma **rede local sem fio**
+- usa **Wi-Fi para conectar dispositivos**
+- **Access Point** transmite o sinal
+- **SSID** é o nome da rede
+- **WPA2/WPA3** protegem a rede
