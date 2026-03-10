@@ -1121,3 +1121,119 @@ Alguns problemas que podem acontecer:
 - troubleshooting é encontrar e corrigir problemas na rede
 - comandos como **ping, tracert e ipconfig** ajudam no diagnóstico
 - problemas comuns envolvem IP, cabos e configuração da rede
+
+---
+
+# Módulo 17 – Comandos de Rede e Teste de Conectividade
+
+ Comandos para Solução de Problemas
+
+Os sistemas operacionais possuem diversos **utilitários de rede em linha de comando (CLI)** que ajudam a identificar e resolver problemas de conectividade. Esses comandos permitem verificar configurações de rede, testar comunicação entre dispositivos e analisar possíveis falhas.
+
+Alguns dos comandos mais utilizados são:
+
+- **ipconfig** – Exibe informações da configuração de IP do computador.
+- **ping** – Testa a conectividade com outros dispositivos na rede.
+- **netstat** – Mostra as conexões de rede ativas.
+- **tracert** – Exibe o caminho que os pacotes percorrem até o destino.
+- **nslookup** – Consulta servidores DNS para obter o endereço IP de um domínio.
+
+---
+
+ O Comando ipconfig
+
+O comando **ipconfig** é utilizado para visualizar as configurações de rede atuais de um dispositivo. Sem um endereço IP válido, o computador não consegue se comunicar na rede local nem acessar a internet.
+
+Ao executar o comando no prompt de comando, são exibidas informações básicas como:
+
+- Endereço IP
+- Máscara de sub-rede
+- Gateway padrão
+
+Exemplo:
+
+- C:> ipconfig
+
+---
+
+ ipconfig /all
+
+O comando **ipconfig /all** mostra informações mais detalhadas sobre a conexão de rede, incluindo:
+
+- Endereço MAC da placa de rede
+- Servidores DNS
+- Servidor DHCP
+- Status do DHCP
+- Informações da concessão de IP
+
+Exemplo:
+
+- C:> ipconfig /all
+
+
+Essas informações são importantes para verificar se o computador recebeu corretamente suas configurações de rede.
+
+---
+
+ ipconfig /release e ipconfig /renew
+
+Quando o endereço IP é atribuído automaticamente por um servidor **DHCP**, é possível renovar essa configuração.
+
+- **ipconfig /release** → Libera o endereço IP atual.
+- **ipconfig /renew** → Solicita um novo endereço IP ao servidor DHCP.
+
+Exemplo:
+
+- C:> ipconfig /release
+- C:> ipconfig /renew
+
+
+Esse procedimento pode resolver problemas de conectividade causados por configurações de IP desatualizadas ou incorretas.
+
+---
+
+ O Comando ping
+
+O **ping** é um dos utilitários de rede mais utilizados para testar a conectividade entre dispositivos em uma rede IP.
+
+Ele envia um pacote chamado **echo request** para um endereço IP ou nome de host.  
+Se o dispositivo de destino receber a mensagem, ele responde com um **echo reply**.
+
+Se a resposta for recebida, significa que a comunicação com o destino está funcionando.
+
+Exemplo testando o gateway:
+
+C:> ping 10.10.10.1
+
+Exemplo testando um site:
+
+- C:> ping [www.cisco.com](http://www.cisco.com/)C:> ping [www.cisco.com](http://www.cisco.com/)
+
+---
+
+ Resultados do Ping
+
+Os resultados do **ping** ajudam a identificar onde pode estar o problema de rede.
+
+Situações possíveis:
+
+- **Ping com sucesso** → Conectividade funcionando.
+- **Request timed out** → O destino não respondeu.
+- **General failure** → Falha na rede local.
+
+Testes comuns incluem:
+
+1. Ping no **gateway padrão**.
+2. Ping em um **endereço IP externo**.
+3. Ping em um **nome de domínio**.
+
+Se o ping para o endereço IP funcionar, mas para o nome não, o problema provavelmente está no **DNS**.
+
+Também é importante lembrar que, em alguns casos, o ping pode falhar devido a **firewalls ou bloqueios de rede**, mesmo que a conexão esteja funcionando.
+
+---
+
+Conclusão
+
+Os comandos **ipconfig** e **ping** são ferramentas essenciais para diagnosticar problemas de rede.  
+Eles permitem verificar configurações de IP, testar conectividade e identificar possíveis falhas na comunicação entre dispositivos.
