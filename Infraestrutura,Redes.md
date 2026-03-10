@@ -204,6 +204,7 @@ Cisco:
 show ip route
 show ip interface brief
 show running-config
+
 ```
 
 ---
@@ -225,7 +226,7 @@ Isso é praticamente:
 🎓 Base sólida para suporte técnico
 🎓 Base para trabalhar com redes locais
 
----
+ ---
 
 # VLAN Comandos Cisco Packet Tracer
 
