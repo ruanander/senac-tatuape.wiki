@@ -983,3 +983,72 @@ Esse comando **permite a rede 192.168.1.0**.
 
 ---
 
+# Módulo 15
+
+ Monitoramento de rede
+
+Monitoramento de rede é o processo de **acompanhar o funcionamento da rede** para identificar problemas.
+
+Ele ajuda a verificar:
+- desempenho da rede
+- falhas de conexão
+- dispositivos ativos
+
+---
+
+ SNMP
+
+SNMP significa **Simple Network Management Protocol**.
+
+É um protocolo usado para **monitorar e gerenciar dispositivos de rede**, como:
+
+- roteadores
+- switches
+- servidores
+
+Ele permite coletar informações como:
+- uso de CPU
+- tráfego da rede
+- status dos equipamentos
+
+---
+
+ Logs de rede
+
+Logs são **registros de eventos da rede**.
+
+Eles mostram informações como:
+- erros
+- acessos
+- atividades do sistema
+
+Servem para **análise e diagnóstico de problemas**.
+
+---
+
+ Ferramentas de monitoramento
+
+Algumas ferramentas usadas para monitorar redes:
+
+- sistemas de monitoramento
+- analisadores de tráfego
+- ferramentas de diagnóstico
+
+Essas ferramentas ajudam a **identificar falhas rapidamente**.
+
+---
+
+ Resumo
+
+- monitoramento acompanha o funcionamento da rede
+- SNMP gerencia dispositivos de rede
+- logs registram eventos do sistema
+- ferramentas ajudam a detectar problemas
+
+---
+
+Obs: 
+O monitoramento é essencial para manter a rede estável, segura e funcionando corretamente em ambientes corporativos.
+
+---
+
