@@ -633,3 +633,62 @@ Essa tag identifica **a qual VLAN o pacote pertence**.
 - Trunk conecta switches
 - 802.1Q identifica a VLAN dos dados
 
+---
+
+# Módulo 9
+
+Inter-VLAN
+
+Inter-VLAN é a comunicação entre **VLANs diferentes**.
+
+Por padrão, dispositivos em VLANs diferentes **não conseguem se comunicar**.
+
+Para permitir a comunicação é necessário usar **um roteador ou switch camada 3**.
+
+---
+
+ Router-on-a-Stick
+
+É um método usado para permitir comunicação entre VLANs usando **um único cabo entre switch e roteador**.
+
+Esse cabo usa **porta trunk**, que transporta várias VLANs.
+
+Cada VLAN é configurada em uma **subinterface no roteador**.
+
+Exemplo:
+
+interface g0/0.10
+encapsulation dot1Q 10
+ip address 192.168.10.1 255.255.255.0
+
+interface g0/0.20
+encapsulation dot1Q 20
+ip address 192.168.20.1 255.255.255.0
+
+---
+
+ Gateway da VLAN
+
+Cada VLAN precisa de um **gateway**.
+
+O gateway é o IP do roteador que permite:
+
+- comunicação entre VLANs
+- acesso a outras redes
+
+Exemplo:
+
+VLAN 10 → gateway 192.168.10.1  
+VLAN 20 → gateway 192.168.20.1  
+
+---
+
+ Resumo
+
+- VLANs são redes separadas
+- dispositivos de VLANs diferentes não se comunicam
+- Inter-VLAN permite comunicação entre VLANs
+- Router-on-a-Stick usa trunk entre switch e roteador
+
+---
+
