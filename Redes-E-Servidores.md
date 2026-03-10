@@ -855,3 +855,65 @@ Tipos comuns:
 - **Access Point** transmite o sinal
 - **SSID** é o nome da rede
 - **WPA2/WPA3** protegem a rede
+
+---
+
+# Módulo 13
+
+ Segurança de rede
+
+Segurança de rede é o conjunto de técnicas usadas para **proteger a rede e os dados** contra acessos não autorizados.
+
+O objetivo é manter:
+- confidencialidade
+- integridade
+- disponibilidade dos dados
+
+---
+
+ Firewall
+
+O **firewall** é um sistema que controla o tráfego da rede.
+
+Ele pode:
+- permitir conexões seguras
+- bloquear acessos suspeitos
+- proteger a rede contra ataques
+
+Funciona analisando **regras de entrada e saída de dados**.
+
+---
+
+ Tipos de ataques
+
+Alguns ataques comuns em redes são:
+
+**Phishing**  
+Tentativa de enganar o usuário para roubar informações.
+
+**Malware**  
+Programas maliciosos que podem danificar o sistema.
+
+**DoS (Denial of Service)**  
+Ataque que tenta derrubar um serviço ou servidor.
+
+---
+
+ Boas práticas de segurança
+
+Algumas medidas importantes:
+
+- usar senhas fortes
+- manter sistemas atualizados
+- usar firewall
+- usar antivírus
+- limitar acesso à rede
+
+---
+
+ Resumo
+
+- segurança de rede protege dados e dispositivos
+- firewall controla o tráfego da rede
+- existem vários tipos de ataques
+- boas práticas ajudam a proteger a rede
