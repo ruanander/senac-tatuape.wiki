@@ -572,3 +572,64 @@ Assim você não precisa decorar números.
 
 ---
 
+# Módulo 8
+
+ VLAN
+VLAN (Virtual LAN) é uma forma de **dividir uma rede física em várias redes virtuais** dentro de um switch.
+
+Isso ajuda a:
+- organizar a rede
+- melhorar a segurança
+- diminuir tráfego desnecessário
+
+Exemplo:
+- VLAN 10 → Administrativo
+- VLAN 20 → Financeiro
+- VLAN 30 → TI
+
+Mesmo usando o **mesmo switch**, os setores ficam separados.
+
+---
+
+ Tipos de portas
+
+ Access
+Porta usada para conectar dispositivos finais:
+- computador
+- notebook
+- impressora
+
+Ela pertence a **uma única VLAN**.
+
+Exemplo:
+
+- switchport mode access
+- switchport access vlan 10
+
+---
+
+ Trunk
+Porta usada para **conectar switches**.
+
+Ela transporta **várias VLANs no mesmo cabo**.
+
+Exemplo:
+
+- switchport mode trunk
+
+---
+
+ 802.1Q (Tagging)
+
+Quando os dados passam pela porta **trunk**, o switch adiciona uma **tag** chamada **802.1Q**.
+
+Essa tag identifica **a qual VLAN o pacote pertence**.
+
+---
+
+ Resumo
+- VLAN divide a rede em redes virtuais
+- Access conecta computadores
+- Trunk conecta switches
+- 802.1Q identifica a VLAN dos dados
+
