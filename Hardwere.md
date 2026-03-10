@@ -604,10 +604,10 @@ Sem o driver correto, o Windows **não sabe usar o hardware** da forma adequada.
 
  ---
 
-# Comandos Cisco Packet Tracer
+# VLAN Comandos Cisco Packet Tracer
 
-VLA ADM 10
-VLA EDU 20
+VLAN ADM 10
+VLAN EDU 20
 
 Switch>
 Switch>enable
