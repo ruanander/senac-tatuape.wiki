@@ -692,3 +692,49 @@ VLAN 20 → gateway 192.168.20.1
 
 ---
 
+# Módulo 10
+
+ STP (Spanning Tree Protocol)
+
+O STP é um protocolo usado em **switches** para evitar **loops na rede**.
+
+Um loop acontece quando existem **vários caminhos entre switches**, fazendo os dados circularem sem parar na rede.
+
+Isso pode causar:
+- lentidão
+- tráfego excessivo
+- queda da rede
+
+O STP resolve isso **bloqueando caminhos redundantes** e deixando apenas **um caminho ativo**. :contentReference[oaicite:0]{index=0}
+
+---
+
+ Como o STP funciona
+
+1. Os switches trocam informações entre si.
+2. Um switch é escolhido como **Root Bridge (switch principal)**.
+3. O STP calcula o **melhor caminho até o Root Bridge**.
+4. Caminhos extras são **bloqueados** para evitar loop.
+
+Se um cabo falhar, o STP **ativa automaticamente outro caminho**.
+
+---
+
+ Vantagens do STP
+
+- evita loop na rede
+- mantém a rede estável
+- permite redundância
+- melhora a confiabilidade da rede
+
+---
+
+ Resumo
+
+- STP evita **loops em redes com switches**
+- escolhe um **switch principal (Root Bridge)**
+- bloqueia caminhos redundantes
+- ativa outro caminho se houver falha
+
+---
+
