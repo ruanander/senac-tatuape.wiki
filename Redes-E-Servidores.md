@@ -738,3 +738,57 @@ Se um cabo falhar, o STP **ativa automaticamente outro caminho**.
 
 ---
 
+# Módulo 11
+
+EtherChannel
+
+EtherChannel é uma tecnologia que **junta várias portas físicas de um switch em uma única conexão lógica**.
+
+Isso aumenta:
+- a **velocidade da rede**
+- a **redundância**
+- a **estabilidade da conexão**
+
+Exemplo:  
+4 portas de 1Gbps podem funcionar como **uma conexão de 4Gbps**.
+
+---
+
+ Vantagens do EtherChannel
+
+- aumenta a **largura de banda**
+- evita **loops na rede**
+- melhora o **desempenho**
+- permite **redundância de links**
+
+---
+
+ Protocolos usados
+
+ PAgP
+- Protocolo da Cisco
+- Automatiza a criação do EtherChannel
+
+ LACP
+- Padrão aberto (IEEE 802.3ad)
+- Funciona com equipamentos de vários fabricantes
+
+---
+
+ Exemplo de configuração (Cisco)
+
+Selecionando várias portas:
+
+- interface range fastEthernet 0/1 - 4
+
+Definindo o grupo EtherChannel:
+
+- channel-group 1 mode active
+
+---
+
+## Resumo
+
+- EtherChannel junta várias portas em uma conexão lógica
+- aumenta velocidade e redundância
+- usa protocolos PAgP ou LACP
