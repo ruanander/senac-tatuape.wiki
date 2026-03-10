@@ -1124,7 +1124,7 @@ Alguns problemas que podem acontecer:
 
 ---
 
-# Módulo 17 – Comandos de Rede e Teste de Conectividade
+# Módulo 17
 
  Comandos para Solução de Problemas
 
