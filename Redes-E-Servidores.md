@@ -917,3 +917,69 @@ Algumas medidas importantes:
 - firewall controla o tráfego da rede
 - existem vários tipos de ataques
 - boas práticas ajudam a proteger a rede
+
+---
+
+# Módulo 14
+
+ ACL (Access Control List)
+
+ACL significa **Access Control List** (Lista de Controle de Acesso).
+
+Ela é usada em roteadores e switches para **controlar o tráfego da rede**.
+
+A ACL pode:
+- permitir tráfego
+- bloquear tráfego
+- controlar quem pode acessar a rede
+
+---
+
+ Tipos de ACL
+
+ ACL Padrão
+Filtra apenas pelo **endereço IP de origem**.
+
+Exemplo:
+Permitir ou bloquear um computador específico.
+
+---
+
+ ACL Estendida
+Filtra usando mais informações:
+
+- IP de origem
+- IP de destino
+- protocolo
+- porta
+
+Isso permite **mais controle sobre o tráfego da rede**.
+
+---
+
+ Como funciona
+
+1. O roteador analisa o pacote de dados.
+2. Ele compara com as regras da ACL.
+3. Decide se o pacote **é permitido ou bloqueado**.
+
+---
+
+ Exemplo simples
+
+- access-list 1 permit 192.168.1.0 0.0.0.255
+
+
+Esse comando **permite a rede 192.168.1.0**.
+
+---
+
+ Resumo
+
+- ACL controla o tráfego da rede
+- pode permitir ou bloquear conexões
+- ACL padrão usa IP de origem
+- ACL estendida usa IP, protocolo e portas
+
+---
+
