@@ -787,7 +787,7 @@ Definindo o grupo EtherChannel:
 
 ---
 
-## Resumo
+ Resumo
 
 - EtherChannel junta várias portas em uma conexão lógica
 - aumenta velocidade e redundância
