@@ -1,67 +1,60 @@
-## Arduino Ethernet
+# Spanning Tree Protocol (STP)
 
-1. Equipamento
+## O que é
 
-- Placa Arduino
-- Placa de Rede
-- Arduino IDE
+O **Spanning Tree Protocol (STP)** é um protocolo usado em switches para **evitar loops em redes Ethernet**.
 
 ---
 
-2. codigo no arduino
+## Por que é importante
 
-```
-/**
- Arduino Ethernet (Configurações básicas de rede)
- @author Ruan Anderson
+Quando existem vários caminhos entre switches, podem ocorrer **loops de rede** (dados circulando sem parar).
 
-*/
+Isso pode causar:
 
-//bibliotecas usadas para este projeto
-#include <SPI.h>
-#include <Ethernet.h>
+- Congestionamento da rede  
+- Pacotes duplicados  
+- Queda de desempenho  
 
-//pinos digitais que não podem ser usados: 0,1,4,10,11,12 e 13
-
-// Gerar um endereço físico (MAC ADDRES) para esta placa
-// htpp://ssl.crox.net/arduinomac
-byte mac[6] = { 0x90, 0xA2, 0xDA, 0xA0, 0x17, 0x8A };
-
-// Instalar (criar) um servidor
-EthernetServer server(80);  //80 é a porta http
-
-void setup() {
-  Serial.begin(9600);
-  // As linhas abaixo iniciam o servidor e atribui automaticamente um IP para o Arduino
-  Ethernet.begin(mac);  //atriui o endereço MAC ao shield Ethernet
-  server.begin();       //inicia o servidor
-
-  // As linhas abaixo exibe o IP da placa Arduino
-  serial.println("Arduino Ethernet Shield:");
-  serial.print("IP: ");
-  serial.println(Ethernet.localIP());  //identifica o IP
-  serial.print("Máscara: ");
-  serial.print(Ethernet.subnetMask());  //identifica a máscara de rede
-  serial.print("Gateway: ");
-  serial.print(Ethernet.gatewayIP());  //identifica o gateway
-  serial.print("DNS: ");
-  serial.print(Ethernet.dnsServerIP());  //identifica o DNS
-}
-
-void loop() {
-}
-
-```
----
-
-3. Objetivo
-Criar um IoT na placa de rede que está conectada no Arduino e poder configurar essa rede para usá-la.
-
-Etapas:
-
-1.
-2.
+O STP resolve isso **bloqueando caminhos redundantes**, mantendo apenas um caminho ativo.
 
 ---
 
-4.
+## Como funciona (simples)
+
+O STP organiza a rede como uma **árvore**, onde:
+
+- Um switch é eleito como **Root Bridge** (principal)  
+- É definido o **melhor caminho até ele**  
+- Caminhos extras são **bloqueados** para evitar loops  
+- Se o caminho principal falhar, um **caminho alternativo é ativado automaticamente**
+
+---
+
+## Analogia simples
+
+Imagine várias ruas ligando dois pontos:
+
+- Se todas ficarem abertas, pode gerar **trânsito em círculo**  
+- O STP “fecha” algumas ruas para organizar o fluxo  
+- Se a principal fechar, outra é aberta automaticamente  
+
+---
+
+## Vantagens
+
+- Evita loops na rede  
+- Mantém a estabilidade  
+- Permite caminhos de backup (redundância)  
+
+---
+
+## Desvantagem
+
+- Pode levar alguns segundos para se reorganizar após uma falha  
+
+---
+
+## Conclusão
+
+O **STP** é essencial em redes com vários switches, pois **organiza os caminhos e evita loops**, garantindo que os dados trafeguem corretamente.
