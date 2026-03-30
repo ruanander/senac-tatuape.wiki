@@ -12,6 +12,8 @@
 - history = mostra os ultimo mil comandos feitos
 - apt update = atualiza os pacotes
 - apt install = instala um pacote
+- cat issue.linuxlogo > issue
+-exit
 
 diretorios:
 
