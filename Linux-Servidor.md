@@ -1,29 +1,134 @@
-## comandos:
+# Servidores e Linux (Resumo Simples)
 
-- pwd = mostra o diretorio em que está
-- shutdown -h now = desliga o servidor
-- reboot = reinicia o servidor
-- clear = limpa a tela
-- cd / = mudar diretorio
-- ls = lista tudo 
-- cd /home = entra no diretorio Home
-- cd .. = volta um nivel
-- cd = volta para o diretorio padrao
-- history = mostra os ultimo mil comandos feitos
-- apt update = atualiza os pacotes
-- apt install = instala um pacote
-- cat issue.linuxlogo > issue
--exit
+🖥️ Servidores no Mundo Corporativo
+Servidores são computadores que fornecem serviços para outros (clientes).
 
-diretorios:
+## Exemplos:
+- Arquivos
+- Sites
+- Banco de dados
+- E-mail
+- Login de usuários
 
-- etc = diretorios para as configurações do linux
-- home = diretorio de usuarios
-- root = diretorio do administrador
-- lost+foud = é a lixeira
+📌 Analogia: como um restaurante atendendo vários clientes.
 
+---
 
-atalhos:
+## Tipos de Servidores
+- Servidor de arquivos → guarda documentos  
+- Servidor web → hospeda sites  
+- Servidor de e-mail → gerencia e-mails  
+- Servidor de banco de dados → armazena dados  
 
-- tab = tenta completar o comando
-- seta pra cima = mostra comandos anteriores
+---
+
+## Data Center
+Local com vários servidores funcionando juntos.
+
+Possui:
+- Refrigeração  
+- Energia reserva  
+- Internet rápida  
+- Segurança  
+
+📌 Analogia: uma grande biblioteca digital.
+
+---
+
+ Linux Server
+Muito usado em empresas porque é:
+- Estável  
+- Seguro  
+- Leve  
+- Flexível  
+
+ 🔧 Kernel
+É o núcleo do sistema.
+
+Funções:
+- Controla hardware  
+- Gerencia memória  
+- Controla processos  
+
+📌 Analogia: motor do sistema.
+
+---
+
+## Distribuições Linux
+- **Debian** → muito estável  
+- **Ubuntu Server** → fácil de usar  
+- **Red Hat (RHEL)** → corporativo (pago)  
+
+📌 Android também usa kernel Linux.
+
+---
+
+## Instalação Debian (Resumo)
+- Escolher: *Graphical Install*  
+- Configurar idioma, rede  
+- Definir senha do root  
+- Usar disco inteiro com LVM  
+- Selecionar:
+  - SSH  
+  - Utilitários padrão  
+
+---
+
+## 👤 Tipos de Usuário
+- `$` → usuário comum  
+- `#` → root (administrador)  
+
+`~` = diretório pessoal
+
+---
+
+## Comandos Básicos
+- `pwd` → mostra diretório atual  
+- `ls` → lista arquivos  
+- `cd` → muda diretório  
+- `clear` → limpa tela  
+- `history` → histórico  
+
+---
+
+## Comandos de Sistema
+- `shutdown -h now` → desliga  
+- `reboot` → reinicia  
+- `exit` → sair  
+
+---
+
+## Gerenciamento de Pacotes
+- `apt update` → atualiza lista  
+- `apt install nome` → instala  
+
+---
+
+## Diretórios Importantes
+- `/etc` → configurações  
+- `/home` → usuários  
+- `/root` → admin  
+- `/lost+found` → recuperação de arquivos  
+
+---
+
+## Atalhos
+- `TAB` → completa comando  
+- `↑` → comandos anteriores  
+
+---
+
+## Rede no Linux
+- `ip a` → mostra IP e MAC  
+
+---
+
+✅ Conclusão
+Servidores são essenciais nas empresas.
+
+O Linux é muito usado porque é:
+- Seguro  
+- Estável  
+- Eficiente  
+
+Saber comandos básicos ajuda a administrar servidores com facilidade.
