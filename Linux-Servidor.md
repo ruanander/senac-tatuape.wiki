@@ -74,7 +74,7 @@ Funções:
 
 ---
 
-## 👤 Tipos de Usuário
+👤 Tipos de Usuário
 - `$` → usuário comum  
 - `#` → root (administrador)  
 
