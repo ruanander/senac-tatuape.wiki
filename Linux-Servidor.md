@@ -123,12 +123,152 @@ Funções:
 
 ---
 
-✅ Conclusão
-Servidores são essenciais nas empresas.
+# Linux Server (Resumo Simples)
 
-O Linux é muito usado porque é:
+## 🐧 O que é Linux
+Linux é muito usado em servidores porque é:
+- Estável  
+- Seguro  
+- Flexível  
+
+Ele é baseado em um **kernel** (núcleo do sistema).
+
+### 🔧 Kernel
+Responsável por:
+- Controlar hardware  
+- Gerenciar memória  
+- Gerenciar processos  
+
+📌 Analogia: é o motor do sistema.
+
+Linux é **open source** (código aberto).
+
+---
+
+## 📦 Distribuições Linux
+Uma distribuição é um sistema completo baseado no Linux.
+
+Inclui:
+- Programas  
+- Ferramentas  
+- Gerenciador de pacotes  
+
+### Principais:
+- **Debian** → estável  
+- **Ubuntu Server** → fácil  
+- **RHEL** → corporativo (pago)  
+
+📌 Android também usa Linux.
+
+---
+
+## 🏢 Linux nas Empresas
+Muito usado porque:
+- Leve  
 - Seguro  
 - Estável  
-- Eficiente  
 
-Saber comandos básicos ajuda a administrar servidores com facilidade.
+Usado em:
+- Servidores web  
+- Nuvem  
+- Internet  
+
+---
+
+## ⚙️ Instalação Debian (Resumo)
+1. Graphical Install  
+2. Configurar idioma e rede  
+3. Criar senha root  
+4. Usar disco com LVM  
+5. Separar /home /var /tmp  
+6. Selecionar:
+   - SSH  
+   - Utilitários padrão  
+
+---
+
+## 👤 Usuários
+- `$` → comum  
+- `#` → root  
+
+`~` = pasta do usuário  
+
+---
+
+## ⌨️ Comandos Básicos
+- `pwd` → mostra pasta atual  
+- `ls` → lista arquivos  
+- `cd` → muda pasta  
+- `clear` → limpa tela  
+- `history` → histórico  
+- `exit` → sair  
+
+---
+
+## 🔄 Sistema
+- `shutdown -h now` → desligar  
+- `reboot` → reiniciar  
+
+---
+
+## 📦 Pacotes
+- `apt update` → atualizar  
+- `apt install nome` → instalar  
+
+---
+
+## 📁 Diretórios
+- `/etc` → configurações  
+- `/home` → usuários  
+- `/root` → admin  
+- `/lost+found` → recuperação  
+
+---
+
+## ⌨️ Atalhos
+- `TAB` → completa comando  
+- `↑` → comandos anteriores  
+
+---
+
+## 🌐 Rede
+- `ip a` → mostra IP e MAC  
+
+---
+
+## 🖥️ Serviços (systemctl)
+- `systemctl status serviço` → status  
+- `systemctl start serviço` → iniciar  
+- `systemctl stop serviço` → parar  
+- `systemctl restart serviço` → reiniciar  
+
+---
+
+## 🔐 SSH (Acesso Remoto)
+Permite acessar o servidor pela rede.
+
+### Porta padrão:
+- 22  
+
+### Exemplo:
+- Usar **PuTTY** no Windows  
+
+Comandos:
+- `systemctl status ssh`  
+- `apt install openssh-server`  
+
+---
+
+## 🧠 Comandos Extras
+- `hostname` → nome do PC  
+- `hostnamectl` → info completa  
+
+---
+
+## ✅ Conclusão
+Linux é essencial para:
+- Servidores  
+- Redes  
+- TI  
+
+Permite controle total do sistema e acesso remoto com SSH.
