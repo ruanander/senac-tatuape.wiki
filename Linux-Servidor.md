@@ -352,7 +352,7 @@ systemctl restart systemd-resolved
  Reiniciar Rede
 
 systemctl restart networking
-# ou
+ ou
 reboot
 
 ---
