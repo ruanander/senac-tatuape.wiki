@@ -232,7 +232,7 @@ Usado em:
 ---
 
 ## 🌐 Rede
-- `ip a` → mostra IP e MAC  
+- ip a → mostra IP e MAC  
 
 ---
 
