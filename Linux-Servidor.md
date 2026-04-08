@@ -272,3 +272,187 @@ Linux é essencial para:
 - TI  
 
 Permite controle total do sistema e acesso remoto com SSH.
+
+---
+
+# Instalação Debian — Servidor Web (Resumo Simples)
+
+## ⚙️ Instalação do Debian
+Durante a instalação:
+
+- Nome de domínio: `domain.com.br`  
+- Ler mídia adicional: **Não**  
+- Proxy: deixar em branco  
+- Perguntas: seguir com **Sim**  
+
+### 📦 Seleção de Software
+Selecionar apenas:
+- Servidor Web  
+- Servidor SSH  
+- Utilitários padrão  
+
+---
+
+## 🌐 IP Fixo
+Exemplo:
+- IP: `10.26.44.222`  
+- Gateway: `10.26.44.1`  
+
+### Passos:
+```bash
+cd /etc/network
+cp interfaces interfaces.bkp
+nano interfaces
+
+---
+
+Alterar:
+
+iface enp0s3 inet static
+    address 10.26.44.222
+    netmask 255.255.255.0
+    gateway 10.26.44.1
+
+---
+
+Comentar:
+
+#auto enp0s3
+
+---
+
+Salvar:
+
+- Ctrl + O
+- Enter
+- Ctrl + X
+
+---
+
+🌍 DNS
+
+apt install systemd-resolved
+systemctl status systemd-resolved
+
+---
+
+Configurar:
+
+cd /etc/systemd
+cp resolved.conf resolved.conf.bkp
+nano resolved.conf
+
+---
+
+Adicionar:
+
+[Resolve]
+DNS=8.8.8.8 8.8.4.4
+
+---
+
+Reiniciar:
+
+systemctl restart systemd-resolved
+
+---
+
+🔄 Reiniciar Rede
+
+systemctl restart networking
+# ou
+reboot
+
+---
+
+✅ Testes
+
+Ver IP:
+
+ip a
+
+Testar DNS:
+
+ping google.com
+
+Testar rede (Windows):
+
+ping 10.26.44.222
+
+---
+
+🌐 Servidor Web (Apache)
+
+Parar:
+
+systemctl stop apache2
+
+Iniciar:
+
+systemctl start apache2
+
+Acessar no navegador:
+
+http://10.26.44.222
+
+---
+
+🧑‍💻 Criar Página Web
+
+cd /var/www/html
+rm index.html
+nano index.html
+
+Exemplo:
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Hello World</title>
+</head>
+<body>
+<h1>Hello World</h1>
+<p>SEUNOME</p>
+</body>
+</html>
+
+Salvar:
+
+Ctrl + O
+Enter
+Ctrl + X
+
+---
+
+🎯 Resultado
+
+Acessando:
+
+http://10.26.44.222
+
+→ sua página aparece
+
+---
+
+✅ Resumo
+
+Foi configurado:
+
+Debian
+IP fixo
+DNS
+Apache
+Página HTML
+
+---
+
+📌 Conclusão
+
+Você criou um servidor web completo:
+
+Montou o servidor
+Definiu IP fixo
+Configurou internet (DNS)
+Criou um site
+
+💡 Simples assim: servidor pronto e funcionando!
