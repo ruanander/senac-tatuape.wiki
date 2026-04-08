@@ -1,16 +1,16 @@
 # Servidores e Linux (Resumo Simples)
 
-🖥️ Servidores no Mundo Corporativo
+ Servidores no Mundo Corporativo
 Servidores são computadores que fornecem serviços para outros (clientes).
 
-## Exemplos:
+ Exemplos:
 - Arquivos
 - Sites
 - Banco de dados
 - E-mail
 - Login de usuários
 
-📌 Analogia: como um restaurante atendendo vários clientes.
+ Analogia: como um restaurante atendendo vários clientes.
 
 ---
 
@@ -74,7 +74,7 @@ Funções:
 
 ---
 
-👤 Tipos de Usuário
+ Tipos de Usuário
 - `$` → usuário comum  
 - `#` → root (administrador)  
 
@@ -82,7 +82,7 @@ Funções:
 
 ---
 
-## Comandos Básicos
+ Comandos Básicos
 - `pwd` → mostra diretório atual  
 - `ls` → lista arquivos  
 - `cd` → muda diretório  
@@ -91,20 +91,20 @@ Funções:
 
 ---
 
-## Comandos de Sistema
+ Comandos de Sistema
 - `shutdown -h now` → desliga  
 - `reboot` → reinicia  
 - `exit` → sair  
 
 ---
 
-## Gerenciamento de Pacotes
+ Gerenciamento de Pacotes
 - `apt update` → atualiza lista  
 - `apt install nome` → instala  
 
 ---
 
-## Diretórios Importantes
+ Diretórios Importantes
 - `/etc` → configurações  
 - `/home` → usuários  
 - `/root` → admin  
@@ -112,20 +112,20 @@ Funções:
 
 ---
 
-## Atalhos
+ Atalhos
 - `TAB` → completa comando  
 - `↑` → comandos anteriores  
 
 ---
 
-## Rede no Linux
+ Rede no Linux
 - `ip a` → mostra IP e MAC  
 
 ---
 
 # Linux Server (Resumo Simples)
 
-## 🐧 O que é Linux
+ O que é Linux
 Linux é muito usado em servidores porque é:
 - Estável  
 - Seguro  
@@ -133,19 +133,19 @@ Linux é muito usado em servidores porque é:
 
 Ele é baseado em um **kernel** (núcleo do sistema).
 
-### 🔧 Kernel
+ Kernel
 Responsável por:
 - Controlar hardware  
 - Gerenciar memória  
 - Gerenciar processos  
 
-📌 Analogia: é o motor do sistema.
+ Analogia: é o motor do sistema.
 
 Linux é **open source** (código aberto).
 
 ---
 
-## 📦 Distribuições Linux
+ Distribuições Linux
 Uma distribuição é um sistema completo baseado no Linux.
 
 Inclui:
@@ -153,16 +153,16 @@ Inclui:
 - Ferramentas  
 - Gerenciador de pacotes  
 
-### Principais:
+ Principais:
 - **Debian** → estável  
 - **Ubuntu Server** → fácil  
 - **RHEL** → corporativo (pago)  
 
-📌 Android também usa Linux.
+ Android também usa Linux.
 
 ---
 
-## 🏢 Linux nas Empresas
+ Linux nas Empresas
 Muito usado porque:
 - Leve  
 - Seguro  
@@ -175,7 +175,7 @@ Usado em:
 
 ---
 
-## ⚙️ Instalação Debian (Resumo)
+ Instalação Debian (Resumo)
 1. Graphical Install  
 2. Configurar idioma e rede  
 3. Criar senha root  
@@ -187,7 +187,7 @@ Usado em:
 
 ---
 
-## 👤 Usuários
+ Usuários
 - `$` → comum  
 - `#` → root  
 
@@ -195,7 +195,7 @@ Usado em:
 
 ---
 
-## ⌨️ Comandos Básicos
+ Comandos Básicos
 - `pwd` → mostra pasta atual  
 - `ls` → lista arquivos  
 - `cd` → muda pasta  
@@ -205,19 +205,19 @@ Usado em:
 
 ---
 
-## 🔄 Sistema
+ Sistema
 - `shutdown -h now` → desligar  
 - `reboot` → reiniciar  
 
 ---
 
-## 📦 Pacotes
+ Pacotes
 - `apt update` → atualizar  
 - `apt install nome` → instalar  
 
 ---
 
-## 📁 Diretórios
+ Diretórios
 - `/etc` → configurações  
 - `/home` → usuários  
 - `/root` → admin  
@@ -225,18 +225,18 @@ Usado em:
 
 ---
 
-## ⌨️ Atalhos
+ Atalhos
 - `TAB` → completa comando  
 - `↑` → comandos anteriores  
 
 ---
 
-## 🌐 Rede
+ Rede
 - ip a → mostra IP e MAC  
 
 ---
 
-## 🖥️ Serviços (systemctl)
+ Serviços (systemctl)
 - `systemctl status serviço` → status  
 - `systemctl start serviço` → iniciar  
 - `systemctl stop serviço` → parar  
@@ -244,13 +244,13 @@ Usado em:
 
 ---
 
-## 🔐 SSH (Acesso Remoto)
+ SSH (Acesso Remoto)
 Permite acessar o servidor pela rede.
 
-### Porta padrão:
+ Porta padrão:
 - 22  
 
-### Exemplo:
+ Exemplo:
 - Usar **PuTTY** no Windows  
 
 Comandos:
@@ -259,13 +259,13 @@ Comandos:
 
 ---
 
-## 🧠 Comandos Extras
+ Comandos Extras
 - `hostname` → nome do PC  
 - `hostnamectl` → info completa  
 
 ---
 
-## ✅ Conclusão
+ Conclusão
 Linux é essencial para:
 - Servidores  
 - Redes  
@@ -275,9 +275,9 @@ Permite controle total do sistema e acesso remoto com SSH.
 
 ---
 
-# Instalação Debian — Servidor Web (Resumo Simples)
+## Instalação Debian — Servidor Web (Resumo Simples)
 
-## ⚙️ Instalação do Debian
+ Instalação do Debian
 Durante a instalação:
 
 - Nome de domínio: `domain.com.br`  
@@ -285,7 +285,7 @@ Durante a instalação:
 - Proxy: deixar em branco  
 - Perguntas: seguir com **Sim**  
 
-### 📦 Seleção de Software
+ Seleção de Software
 Selecionar apenas:
 - Servidor Web  
 - Servidor SSH  
@@ -293,18 +293,17 @@ Selecionar apenas:
 
 ---
 
-## 🌐 IP Fixo
+ IP Fixo
 Exemplo:
 - IP: 10.26.44.222 
 - Gateway: 10.26.44.1  
 
-### Passos:
+ Passos:
 bash
 cd /etc/network
 cp interfaces interfaces.bkp
 nano interfaces
 
----
 
 Alterar:
 
@@ -313,13 +312,11 @@ iface enp0s3 inet static
     netmask 255.255.255.0
     gateway 10.26.44.1
 
----
 
 Comentar:
 
 #auto enp0s3
 
----
 
 Salvar:
 
@@ -327,14 +324,12 @@ Salvar:
 - Enter
 - Ctrl + X
 
----
 
-🌍 DNS
+ DNS
 
 apt install systemd-resolved
 systemctl status systemd-resolved
 
----
 
 Configurar:
 
@@ -342,22 +337,19 @@ cd /etc/systemd
 cp resolved.conf resolved.conf.bkp
 nano resolved.conf
 
----
 
 Adicionar:
 
 [Resolve]
 DNS=8.8.8.8 8.8.4.4
 
----
 
 Reiniciar:
 
 systemctl restart systemd-resolved
 
----
 
-🔄 Reiniciar Rede
+ Reiniciar Rede
 
 systemctl restart networking
 # ou
@@ -365,7 +357,7 @@ reboot
 
 ---
 
-✅ Testes
+ Testes
 
 Ver IP:
 
@@ -381,7 +373,7 @@ ping 10.26.44.222
 
 ---
 
-🌐 Servidor Web (Apache)
+ Servidor Web (Apache)
 
 Parar:
 
@@ -397,7 +389,7 @@ http://10.26.44.222
 
 ---
 
-🧑‍💻 Criar Página Web
+ Criar Página Web
 
 cd /var/www/html
 rm index.html
@@ -424,7 +416,7 @@ Ctrl + X
 
 ---
 
-🎯 Resultado
+ Resultado
 
 Acessando:
 
@@ -434,7 +426,7 @@ http://10.26.44.222
 
 ---
 
-✅ Resumo
+ Resumo
 
 Foi configurado:
 
@@ -446,7 +438,7 @@ Página HTML
 
 ---
 
-📌 Conclusão
+ Conclusão
 
 Você criou um servidor web completo:
 
@@ -455,4 +447,4 @@ Definiu IP fixo
 Configurou internet (DNS)
 Criou um site
 
-💡 Simples assim: servidor pronto e funcionando!
+ Simples assim: servidor pronto e funcionando!
