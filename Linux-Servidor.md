@@ -295,11 +295,11 @@ Selecionar apenas:
 
 ## 🌐 IP Fixo
 Exemplo:
-- IP: `10.26.44.222`  
-- Gateway: `10.26.44.1`  
+- IP: 10.26.44.222 
+- Gateway: 10.26.44.1  
 
 ### Passos:
-```bash
+bash
 cd /etc/network
 cp interfaces interfaces.bkp
 nano interfaces
