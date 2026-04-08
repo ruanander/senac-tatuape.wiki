@@ -397,6 +397,8 @@ nano index.html
 
 Exemplo:
 
+```
+
 <!DOCTYPE html>
 <html>
 <head>
@@ -407,6 +409,8 @@ Exemplo:
 <p>SEUNOME</p>
 </body>
 </html>
+
+```
 
 Salvar:
 
