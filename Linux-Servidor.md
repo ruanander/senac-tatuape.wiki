@@ -452,3 +452,90 @@ Configurou internet (DNS)
 Criou um site
 
  Simples assim: servidor pronto e funcionando!
+
+---
+
+
+# WordPress + LAMP
+
+ O que é WordPress
+- Criar sites, blogs e lojas
+- Muito usado na internet
+
+ O que é LAMP
+- Linux = sistema
+- Apache = servidor
+- MariaDB/MySQL = banco
+- PHP = linguagem
+
+---
+
+ 1. Preparação
+systemctl status apache2
+
+---
+
+ 2. Banco de Dados
+apt install mariadb-server
+systemctl status mariadb
+mariadb-secure-installation
+
+---
+
+ 3. Criar Banco
+mariadb
+
+CREATE DATABASE wordpress;
+CREATE USER 'admin'@'localhost' IDENTIFIED BY '123@senac';
+GRANT ALL PRIVILEGES ON wordpress.* TO 'admin'@'localhost';
+FLUSH PRIVILEGES;
+quit
+
+---
+
+ 4. PHP + phpMyAdmin
+apt install php phpmyadmin
+systemctl restart apache2
+php -v
+
+Acessar:
+http://IP/phpmyadmin
+
+---
+
+ 5. Ajustar memória
+cd /etc/php/8.x/apache2/
+cp php.ini php.ini.bkp
+nano php.ini
+
+Alterar:
+memory_limit = 512M
+
+systemctl restart apache2
+
+---
+
+ 6. Instalar WordPress
+cd /var/www/html
+rm index.html
+
+cd ..
+wget https://wordpress.org/latest.tar.gz
+tar -xzvf latest.tar.gz
+rsync -avP wordpress/ /var/www/html/
+chown -R www-data:www-data /var/www/html
+
+---
+
+ 7. Finalizar
+Acessar:
+http://IP_DO_SERVIDOR
+
+---
+
+ Conclusão
+- Linux
+- Apache
+- MariaDB
+- PHP
+- WordPress
