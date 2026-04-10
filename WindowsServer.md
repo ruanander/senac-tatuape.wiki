@@ -103,7 +103,7 @@ Exemplo:
 
 ## Nome do Servidor
 Exemplo:
-- SRVBruss
+- SRVRuan
 
 ---
 
