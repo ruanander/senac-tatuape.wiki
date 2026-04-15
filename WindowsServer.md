@@ -1,114 +1,184 @@
-# Windows Server
+# Windows Server + RAID + Tipos de Rede
 
-## O que é
+## Windows Server
+
+### O que é
 - Sistema da Microsoft para empresas
 - Gerencia rede, usuários e serviços
 
-**Resumo:** é o "cérebro da empresa"
+**Resumo:** “cérebro da empresa”
 
 ---
 
-## Funções principais
+### Funções
 
-### Usuários
+#### Usuários (Active Directory)
 - Criar contas
 - Definir permissões
-- Controlar acesso (Active Directory)
+- Controlar login
 
-### Arquivos
+#### Arquivos
 - Compartilhar pastas
 - Controlar acesso
-- Armazenar dados
 
-### Serviços
+#### Serviços
 - DHCP → IP automático
 - DNS → nomes para IP
 - Web → sites
 - Impressão
 
-### Segurança
-- Controle de acesso
+#### Segurança
 - Senhas
 - Firewall
+- Controle de acesso
 
-### Virtualização
-- Criar máquinas virtuais (Hyper-V)
-
----
-
-## Diferença
-
-Windows comum:
-- Uso pessoal
-- 1 usuário
-
-Windows Server:
-- Uso empresarial
-- Vários usuários
-- Gerencia rede
+#### Virtualização
+- Hyper-V (máquinas virtuais)
 
 ---
 
-## Onde é usado
-- Empresas
-- Escolas
-- Hospitais
-- Bancos
-- Data centers
+### Diferença
+
+| Windows comum | Windows Server |
+|-------------|--------------|
+| Uso pessoal | Uso empresarial |
+| 1 usuário | Vários usuários |
+| Simples | Avançado |
 
 ---
 
-## Versões
-
-### Standard
-- Básico
-- Pequenas empresas
-
-### Datacenter
-- Completo
-- Grandes empresas
+### Versões
+- **Standard** → básico
+- **Datacenter** → completo
 
 ---
 
-## Instalação
-- Iniciar pelo ISO
+### Instalação
+- Iniciar ISO
 - Escolher idioma
-- Selecionar:
-  Datacenter (com interface gráfica)
+- Selecionar: Datacenter (GUI)
 
 ---
 
-## NIC Teaming
-
-Serve para juntar placas de rede
-
-Vantagens:
+### NIC Teaming
+- Junta placas de rede
 - Mais velocidade
 - Redundância
 
-Configuração:
-- Modo: independente
-- Balanceamento: dinâmico
-
 ---
 
-## IP Fixo
-
-Exemplo:
-- IP: 192.168.32.10
+### IP Fixo (exemplo)
+- IP: 192.168.31.10
 - Máscara: 255.255.255.0
-- Gateway: 192.168.32.1
+- Gateway: 192.168.31.1
 
 ---
 
-## Nome do Servidor
-Exemplo:
-- SRVRuan
+## RAID
+
+### O que é
+- Uso de vários discos
+- Mais segurança e desempenho
+
+⚠️ RAID NÃO substitui backup
 
 ---
 
-## Conclusão
-- Gerencia rede
+### RAID 1 (Espelho)
+- 2 discos
+- Um copia o outro
+
+✔ Segurança alta  
+❌ Usa mais espaço  
+
+---
+
+### RAID 5 (Paridade)
+- 3+ discos
+- Dados distribuídos
+
+✔ Melhor uso de espaço  
+✔ Bom desempenho  
+❌ Mais complexo  
+
+---
+
+### Comparação
+
+| Tipo | Discos | Segurança | Desempenho | Espaço |
+|------|--------|----------|------------|--------|
+| RAID 1 | 2 | Alta | Normal | 50% |
+| RAID 5 | 3+ | Média/Alta | Bom | Melhor |
+
+---
+
+## Tipos de Rede
+
+### Workgroup
+- Sem servidor
+- Cada PC separado
+- Pouca segurança
+
+**Resumo:** rede simples
+
+---
+
+### Cliente-Servidor (Active Directory)
+- Servidor controla tudo
+- Login centralizado
+- Mais seguro
+
+**Resumo:** rede profissional
+
+---
+
+### Active Directory (AD)
 - Controla usuários
-- Armazena dados
-- Mantém serviços ativos
+- Centraliza acesso
+- Servidor vira:
+  - Domain Controller (DC)
+
+---
+
+### Estrutura
+Exemplo:
+- ruan.tec
+- sp.ruan.tec
+- sc.ruan.tec
+
+---
+
+### RODC
+- Servidor somente leitura
+- Usado em filiais
+
+---
+
+## DHCP
+
+### O que é
+- Distribui IP automaticamente
+
+---
+
+### Exemplo de escopo
+- IP: 192.168.31.100 → 192.168.31.200
+- Gateway: 192.168.31.1
+- DNS: 192.168.31.10
+
+---
+
+### Teste
+ipconfig
+
+---
+
+## Resumo Final
+
+- Windows Server → gerencia tudo
+- RAID → protege dados
+- AD → controla usuários
+- DHCP → entrega IP
+- DNS → resolve nomes
+
+💡 Isso forma uma rede completa e profissional
