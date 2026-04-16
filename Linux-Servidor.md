@@ -455,35 +455,39 @@ Criou um site
 
 ---
 
-
 # WordPress + LAMP
 
- O que é WordPress
+## O que é WordPress
 - Criar sites, blogs e lojas
 - Muito usado na internet
 
- O que é LAMP
+## O que é LAMP
 - Linux = sistema
 - Apache = servidor
 - MariaDB/MySQL = banco
 - PHP = linguagem
 
----
-
- 1. Preparação
+## Preparação
+```bash
 systemctl status apache2
 
 ---
 
- 2. Banco de Dados
-apt install mariadb-server
-systemctl status mariadb
-mariadb-secure-installation
+Banco de Dados
+
+- apt install mariadb-server
+- systemctl status mariadb
+- mariadb-secure-installation
 
 ---
 
- 3. Criar Banco
+Criar Banco
+
 mariadb
+
+
+Modificações
+
 
 CREATE DATABASE wordpress;
 CREATE USER 'admin'@'localhost' IDENTIFIED BY '123@senac';
@@ -493,47 +497,57 @@ quit
 
 ---
 
- 4. PHP + phpMyAdmin
-apt install php phpmyadmin
-systemctl restart apache2
-php -v
+PHP + phpMyAdmin
+
+- apt install php phpmyadmin
+- systemctl restart apache2
+- php -v
+
 
 Acessar:
-http://IP/phpmyadmin
+http://ip/phpmyadmin
+
+Ajustar memóriaAcessar:
+http://ip/phpmyadmin
 
 ---
 
- 5. Ajustar memória
-cd /etc/php/8.x/apache2/
-cp php.ini php.ini.bkp
-nano php.ini
+Ajustar memória
+
+- cd /etc/php/8.x/apache2/
+- cp php.ini php.ini.bkp
+- nano php.ini
 
 Alterar:
 memory_limit = 512M
 
-systemctl restart apache2
+- systemctl restart apache2
 
 ---
 
- 6. Instalar WordPress
-cd /var/www/html
-rm index.html
+Instalar WordPress
 
-cd ..
-wget https://wordpress.org/latest.tar.gz
-tar -xzvf latest.tar.gz
-rsync -avP wordpress/ /var/www/html/
-chown -R www-data:www-data /var/www/html
+- cd /var/www/html
+- rm index.html
+
+- cd ..
+- wget https://wordpress.org/latest.tar.gz
+- tar -xzvf latest.tar.gz
+
+- rsync -avP wordpress/ /var/www/html/
+- chown -R www-data:www-data /var/www/html
 
 ---
 
- 7. Finalizar
+Finalizar
+
 Acessar:
 http://IP_DO_SERVIDOR
 
 ---
 
- Conclusão
+Conclusão
+
 - Linux
 - Apache
 - MariaDB
