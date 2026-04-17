@@ -468,7 +468,7 @@ Criou um site
 - PHP = linguagem
 
 ## Preparação
-```bash
+bash
 systemctl status apache2
 
 ---
@@ -602,7 +602,7 @@ root
  Configurar Rede
 
 Testes:
-```bash
+bash
 ping google.com
 ip a
 
@@ -666,7 +666,8 @@ Apache usa porta 80
 Segurança
 Acesso admin pode ser restrito
 Recomenda-se limitar por IP
-Conclusão
+
+## Conclusão
 
 Você configurou:
 
