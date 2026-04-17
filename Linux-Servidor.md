@@ -553,3 +553,132 @@ Conclusão
 - MariaDB
 - PHP
 - WordPress
+
+---
+
+# Apache Tomcat
+
+ O que é o Tomcat?
+O Apache Tomcat é um servidor que executa aplicações Java na web.
+
+Usado para:
+- Sistemas web em Java
+- APIs
+- Aplicações corporativas
+
+Analogia:
+Apache entrega HTML  
+Tomcat executa Java e gera páginas dinâmicas  
+
+---
+
+ Etapas Gerais
+- Instalar Debian  
+- Configurar rede  
+- Instalar Java  
+- Instalar Tomcat  
+- Configurar acesso  
+
+---
+
+ Instalar Debian
+- Graphic Install  
+- Domínio: opcional  
+- Senha do root  
+
+Particionamento:
+- Assistido com LVM  
+- /home, /var e /tmp separados  
+
+Selecionar:
+- Servidor SSH  
+- Utilitários padrão  
+
+Login:
+root  
+
+---
+
+ Configurar Rede
+
+Testes:
+```bash
+ping google.com
+ip a
+
+Teste em outro PC:
+
+ping IP_DO_SERVIDOR
+
+---
+
+Instalar Java
+
+apt install default-jdk
+
+Verificar:
+
+java -version
+javac -version
+
+---
+
+Instalar Tomcat
+
+apt install tomcat11 tomcat11-admin tomcat11-examples tomcat11-docs
+
+Verificar:
+
+systemctl status tomcat11
+
+Acessar:
+http://IP_DO_SERVIDOR:8080
+
+---
+
+Criar Usuário Admin
+
+cd /etc/tomcat11
+cp tomcat-users.xml tomcat-users.xml.bkp
+nano tomcat-users.xml
+
+Adicionar:
+
+<user username="admin" password="SUA_SENHA" roles="manager-gui,admin-gui"/>
+
+Reiniciar:
+
+systemctl restart tomcat11
+
+---
+
+Acessar Painel
+
+http://IP_DO_SERVIDOR:8080
+
+Login:
+
+Usuário: admin
+Senha: definida
+Informações Importantes
+Porta padrão: 8080
+Apache usa porta 80
+Segurança
+Acesso admin pode ser restrito
+Recomenda-se limitar por IP
+Conclusão
+
+Você configurou:
+
+Debian
+Rede
+Java
+Tomcat
+
+Resumo:
+
+Debian = base
+Java = funcionamento
+Tomcat = servidor Java
+
+Servidor pronto para aplicações web em Java
