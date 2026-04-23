@@ -683,3 +683,332 @@ Java = funcionamento
 Tomcat = servidor Java
 
 Servidor pronto para aplicações web em Java
+
+---
+
+# 🌐 SERVIDORES + LINUX + WINDOWS + WEB + BANCO + TOMCAT
+
+---
+
+# 🐧 LINUX SERVER (DEBIAN)
+
+## 📌 Conceito
+Linux é um sistema operacional:
+- Estável
+- Seguro
+- Flexível
+- Muito usado em servidores
+
+### Kernel
+Responsável por:
+- Hardware
+- Memória
+- Processos
+
+---
+
+## 📂 Comandos básicos
+```bash
+pwd
+ls
+cd /
+cd ..
+cd ~
+clear
+history
+ip a
+cat arquivo.txt
+```
+
+## ⚙️ Sistema
+```bash
+shutdown -h now
+reboot
+```
+
+## 📦 Pacotes
+```bash
+apt update
+apt install nome
+```
+
+---
+
+## 📁 Diretórios importantes
+- /etc → configurações
+- /home → usuários
+- /root → admin
+- /lost+found → recuperação
+
+---
+
+# 🌍 SERVIDOR WEB (APACHE)
+
+## 📌 Controle
+```bash
+systemctl start apache2
+systemctl stop apache2
+systemctl status apache2
+```
+
+## 📄 Criar site
+```bash
+cd /var/www/html
+rm index.html
+nano index.html
+```
+
+### HTML básico
+```html
+<h1>Hello World</h1>
+```
+
+---
+
+# 🌐 REDE (IP FIXO)
+
+```bash
+cd /etc/network
+cp interfaces interfaces.bkp
+nano interfaces
+```
+
+Configurar:
+```
+iface enp0s3 inet static
+ address 10.0.0.10
+ netmask 255.255.255.0
+ gateway 10.0.0.1
+```
+
+Reiniciar:
+```bash
+reboot
+```
+
+---
+
+# 🐘 WORDPRESS + LAMP
+
+## 📌 LAMP
+- Linux
+- Apache
+- MariaDB
+- PHP
+
+---
+
+## 🗄️ Banco de Dados
+```bash
+apt install mariadb-server
+systemctl status mariadb
+mariadb-secure-installation
+```
+
+Criar banco:
+```sql
+CREATE DATABASE wordpress;
+CREATE USER 'admin'@'localhost' IDENTIFIED BY '123@senac';
+GRANT ALL PRIVILEGES ON wordpress.* TO 'admin'@'localhost';
+FLUSH PRIVILEGES;
+```
+
+---
+
+## 🧠 PHP + phpMyAdmin
+```bash
+apt install php phpmyadmin
+systemctl restart apache2
+php -v
+```
+
+Acessar:
+```
+http://IP/phpmyadmin
+```
+
+---
+
+## ⚡ Ajustar memória
+```bash
+cd /etc/php/8.x/apache2/
+cp php.ini php.ini.bkp
+nano php.ini
+```
+
+Alterar:
+```
+memory_limit = 512M
+```
+
+```bash
+systemctl restart apache2
+```
+
+---
+
+## 📥 Instalar WordPress
+```bash
+cd /var/www/html
+rm index.html
+cd ..
+wget https://wordpress.org/latest.tar.gz
+tar -xzvf latest.tar.gz
+rsync -avP wordpress/ /var/www/html/
+chown -R www-data:www-data /var/www/html
+```
+
+Acessar:
+```
+http://IP_DO_SERVIDOR
+```
+
+---
+
+# ☕ APACHE TOMCAT
+
+## 📌 Instalar Java
+```bash
+apt install default-jdk
+java -version
+```
+
+## 📌 Instalar Tomcat
+```bash
+apt install tomcat11 tomcat11-admin
+systemctl status tomcat11
+```
+
+Acessar:
+```
+http://IP:8080
+```
+
+---
+
+## 👤 Usuário admin
+```bash
+cd /etc/tomcat11
+nano tomcat-users.xml
+```
+
+Adicionar:
+```xml
+<user username="admin" password="123" roles="manager-gui,admin-gui"/>
+```
+
+```bash
+systemctl restart tomcat11
+```
+
+---
+
+# 🗄️ MYSQL + WORKBENCH
+
+## Criar usuário
+```bash
+mysql -u root -p
+```
+
+```sql
+CREATE USER 'dba'@'%' IDENTIFIED BY '123@senac';
+GRANT ALL PRIVILEGES ON *.* TO 'dba'@'%';
+FLUSH PRIVILEGES;
+```
+
+---
+
+## 💻 Workbench
+- Criar conexão (IP + usuário dba)
+- Executar com Ctrl + Enter
+
+---
+
+## 💾 Backup
+Exportar:
+- Administration → Data Export
+
+Importar:
+- Data Import/Restore
+
+---
+
+# 🪟 WINDOWS SERVER
+
+## 📌 Funções
+- Active Directory
+- DHCP
+- DNS
+- Arquivos
+- Segurança
+
+---
+
+## 🔧 Configurar IP
+```
+IP: 192.168.1.10
+Máscara: 255.255.255.0
+Gateway: 192.168.1.1
+```
+
+---
+
+## 🧠 Active Directory
+
+### Criar OU
+- Novo → Unidade Organizacional
+
+### Criar usuário
+- Novo → Usuário
+
+### Adicionar ao domínio
+- Sistema → Alterar → Domínio
+
+---
+
+# 🧩 DHCP
+
+Configurar escopo:
+- IP inicial/final
+- Gateway
+- DNS
+
+---
+
+# 💾 RAID
+
+## RAID 1
+- Espelho
+- Alta segurança
+
+## RAID 5
+- Melhor desempenho
+- 3 discos
+
+---
+
+# 🧠 RESUMO FINAL
+
+Linux → sistema  
+Apache → site  
+MariaDB → banco  
+PHP → lógica  
+WordPress → site pronto  
+Tomcat → Java web  
+Windows Server → rede corporativa  
+
+---
+
+# 🚀 RESULTADO FINAL
+
+Você montou:
+- Servidor Linux
+- Servidor Web
+- Banco de Dados
+- WordPress
+- Tomcat
+- Active Directory
+- DHCP
+- RAID
+
+👉 Isso é base profissional de TI
