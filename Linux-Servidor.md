@@ -1012,3 +1012,206 @@ Você montou:
 - RAID
 
 👉 Isso é base profissional de TI
+
+---
+
+# ☕ TOMCAT + MYSQL + WORKBENCH + BACKUP
+
+---
+
+# 🗄️ Criar Usuário Administrador no MySQL
+
+## Acessar MySQL
+```bash
+mysql -u root -p
+```
+
+Digite a senha do root.
+
+---
+
+## Criar usuário DBA
+```sql
+CREATE USER 'dba'@'%' IDENTIFIED BY '123@senac';
+```
+
+### 📌 Explicação
+- `%` = permite acesso de qualquer IP
+
+---
+
+## Dar permissões
+```sql
+GRANT ALL PRIVILEGES ON *.* TO 'dba'@'%';
+FLUSH PRIVILEGES;
+```
+
+### 🧠 Analogia
+O usuário `dba` funciona como um administrador geral do banco de dados.
+
+---
+
+# 💻 MYSQL WORKBENCH
+
+## 📌 O que é?
+Ferramenta gráfica para gerenciar bancos de dados MySQL.
+
+### 🧠 Analogia
+É como um “VS Code” do banco de dados.
+
+---
+
+# 🔌 Criar Conexão
+
+## Passo a passo
+1. Abrir MySQL Workbench
+2. Clicar em `+` (Nova conexão)
+
+Preencher:
+- Nome da conexão → ServidorDB
+- Host → IP do servidor
+- Usuário → dba
+
+3. Clique em OK
+
+---
+
+# 🔑 Conectar
+
+1. Clique na conexão criada
+2. Digite a senha
+3. Conecte
+
+---
+
+# ▶️ Executar Comandos
+
+## Atalho
+```text
+Ctrl + Enter
+```
+
+---
+
+## Exemplos
+```sql
+SHOW DATABASES;
+
+USE agenda;
+
+SELECT * FROM contatos;
+```
+
+---
+
+# 💾 BACKUP DO BANCO
+
+## Exportar Backup
+
+### Caminho
+```text
+Administration → Data Export
+```
+
+### Passos
+1. Selecionar banco
+2. Escolher:
+```text
+Dump Structure and Data
+```
+3. Clique em:
+```text
+Start Export
+```
+
+---
+
+## 🧠 Analogia
+Backup é como tirar uma foto do banco de dados para recuperação futura.
+
+---
+
+# ❌ APAGAR BANCO
+
+```sql
+DROP DATABASE agenda;
+```
+
+⚠️ Remove tudo permanentemente.
+
+---
+
+# ♻️ RESTAURAR BACKUP
+
+## Importante
+Antes de restaurar:
+```sql
+CREATE DATABASE agenda;
+```
+
+---
+
+## Importar Backup
+
+### Caminho
+```text
+Administration → Data Import/Restore
+```
+
+### Passos
+1. Selecione o backup
+2. Escolha o banco
+3. Clique em:
+```text
+Start Import
+```
+
+---
+
+# 🔒 SEGURANÇA
+
+## Mais seguro
+Ao invés de:
+```sql
+'dba'@'%'
+```
+
+Use:
+```sql
+'dba'@'192.168.0.%'
+```
+
+Isso limita acesso apenas à rede local.
+
+---
+
+# 🌐 Uso Real
+
+Muito usado em:
+- Sistemas Web
+- Tomcat + MySQL
+- APIs
+- Aplicações empresariais
+
+---
+
+# ✅ CONCLUSÃO
+
+Agora você consegue:
+- Criar usuários MySQL
+- Acessar remotamente
+- Usar MySQL Workbench
+- Fazer backup
+- Restaurar banco
+
+---
+
+# 🚀 RESUMO FINAL
+
+```text
+Usuário DBA → administrador do banco
+Workbench → interface gráfica
+Backup → segurança
+Restore → recuperação
+Tomcat + MySQL → ambiente profissional
+```
